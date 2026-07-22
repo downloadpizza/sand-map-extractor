@@ -299,16 +299,29 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
     view_cache, missing = {}, set()
     empty_views = {}
 
+    def resolve_view(v):
+        """Find v's prefab in the index, tolerating the two naming shapes the roster uses.
+
+        The index is keyed by prefab BASENAME (see above), but view names arrive in three
+        forms: a bare basename, a path-qualified one ("Weapons/item_antiReactorGun"), and
+        one whose asset carries a "_prefab" suffix the blueprint name omits
+        ("item_artefact_crystal" -> "item_artefact_crystal_prefab"). Matching only the raw
+        string silently dropped every view of the latter two shapes.
+        """
+        base = v.split("/")[-1]
+        return idx.get(v) or idx.get(base) or idx.get(base + "_prefab")
+
     def get_view(v):
         if v in view_cache:
             return view_cache[v]
-        if v not in idx:
+        go = resolve_view(v)
+        if go is None:
             missing.add(v)
             view_cache[v] = []
             return []
         parts = []
         fails = []
-        for local, mo, mat_ids in prefab_meshes(idx[v], fails, want_mats=True):
+        for local, mo, mat_ids in prefab_meshes(go, fails, want_mats=True):
             try:
                 V, groups = parse_obj_submeshes(mo.export())
             except Exception as e:
@@ -558,10 +571,27 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
         print(f"  {key}: {nobj} objects ({ngeo} modelled, {nobj - ngeo} markers), "
               f"base {base_tris[0]//1000}k->{base_tris[1]//1000}k tris, {len(g.nodes)} nodes "
               f"-> {len(data)/1e6:.1f} MB raw", flush=True)
+        # Anything that silently failed to produce geometry for THIS location.
+        for lbl, d in (("base/structure", drop_base), ("interactable", drop_obj)):
+            if d:
+                n = sum(d.values())
+                print(f"    [DROPPED {lbl}] {n} instances across {len(d)} distinct "
+                      f"blueprints produced no mesh:", flush=True)
+                for k2, c in sorted(d.items(), key=lambda kv: -kv[1])[:15]:
+                    print(f"      {c:5d}x  {k2}", flush=True)
+                if len(d) > 15:
+                    print(f"      … and {len(d) - 15} more", flush=True)
 
     write_manifest(out_dir, manifest)
     if missing:
-        print(f"\n[MISSING MODELS] {len(missing)} views NOT in prefab index", flush=True)
+        print(f"\n[MISSING MODELS] {len(missing)} views NOT in prefab index:", flush=True)
+        for v in sorted(missing):
+            print(f"  {v}", flush=True)
+    if empty_views:
+        print(f"\n[EMPTY VIEWS] {len(empty_views)} views resolved but yielded no geometry:",
+              flush=True)
+        for v, why in sorted(empty_views.items()):
+            print(f"  {v}: {why}", flush=True)
     return manifest
 
 
