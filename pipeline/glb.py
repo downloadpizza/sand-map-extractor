@@ -60,11 +60,28 @@ def weld(V, F, decimals=5):
 
 
 def qem_decimate(V, F, reduce):
-    import fast_simplification as fsimp
+    """Collapse F to (1-reduce) of its triangles WITHOUT eroding the mesh outline.
+
+    fast_simplification has no border lock (it rejects lock_boundary/preserve_boundary), so
+    to hit a fixed quota it eventually spends its budget on open boundary edges. Measured over
+    28 real submeshes at reduce=0.8 it retained only 24% of boundary edges -- 3% on a railing,
+    18% on a floor. That erosion IS the "floors look eaten" bug: a floor panel's outline is
+    boundary edges. pyfqmr's preserve_border pins those vertices; the same 28 meshes keep 100%
+    of their boundary, at 57% reduction instead of 75%.
+
+    The weld above is what makes this work: Unity's OBJ export splits vertices at UV/submesh
+    seams, and unwelded those fake seams read as boundary too -- locking them would block
+    nearly all decimation. Welding first leaves only genuine outlines pinned.
+    """
+    import pyfqmr
     V, F = weld(V, F)                                   # weld seams so QEM doesn't tear the panel
     if len(F) == 0:
         return V.astype(np.float32), F.astype(np.int64)
-    Vo, Fo = fsimp.simplify(V.astype(np.float32), F.astype(np.int64), target_reduction=float(reduce))
+    target = max(4, int(len(F) * (1.0 - float(reduce))))
+    s = pyfqmr.Simplify()
+    s.setMesh(V.astype(np.float64), F.astype(np.int32))
+    s.simplify_mesh(target_count=target, aggressiveness=7, preserve_border=True, verbose=False)
+    Vo, Fo, _ = s.getMesh()
     return Vo.astype(np.float32), Fo.astype(np.int64)
 
 
@@ -276,7 +293,7 @@ def _maxedge_cull(V, F, maxedge):
 
 
 def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
-             reduce=0.8, maxedge=0.0):
+             reduce=0.8, maxedge=0.0, keep_hidden=False):
     """Bake every target that has an instances file. Writes <out_dir>/<key>.glb.gz + manifest.json.
     Returns the manifest list."""
     os.makedirs(out_dir, exist_ok=True)
@@ -430,9 +447,11 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
         # ---- base: one glTF mesh/material per distinct Unity material id ----
         if base_mat:
             n0 = nF = 0
-            hidden = _mat_hidden()
+            hidden = set() if keep_hidden else _mat_hidden()
+            hid = []                       # (mid, tris) skipped as non-display materials
             for mid, b in sorted(base_mat.items(), key=lambda kv: -kv[1]["off"]):
                 if str(mid) in hidden:
+                    hid.append((mid, sum(len(f) for f in b["F"])))
                     continue
                 V = np.concatenate(b["V"])
                 F = np.concatenate(b["F"])
@@ -448,6 +467,13 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
                 mi, c, h = g.mesh(Vg, Fg, gm)
                 g.node(mi, extras={"base": True, "mid": str(mid)}, translation=c, scale=h)
             base_tris = (n0, nF)
+            if hid:
+                ht = sum(t for _, t in hid)
+                print(f"    [HIDDEN MATERIALS] {len(hid)} base material groups skipped via "
+                      f"data/material_hidden.json = {ht} tris ({100.0*ht/max(ht+nF,1):.1f}% of base):",
+                      flush=True)
+                for mid, t in sorted(hid, key=lambda kv: -kv[1])[:10]:
+                    print(f"      {t:7d} tris  mat_{mid}", flush=True)
         # ---- sand ground surface ----
         sp = os.path.join(sand_dir, key + ".npz")
         if os.path.exists(sp):

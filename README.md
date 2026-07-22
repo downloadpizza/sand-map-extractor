@@ -53,7 +53,8 @@ objects.
 ## Requirements
 
 - **Python 3.9+**
-- The Python packages in `requirements.txt` (`UnityPy`, `numpy`, `Pillow`, `fast-simplification`)
+- The Python packages in `requirements.txt` (`UnityPy`, `TypeTreeGeneratorAPI`, `numpy`, `Pillow`,
+  `pyfqmr`)
 - A **local install of SAND** (the extractor reads files from it — nothing is downloaded, no network,
   no game process is launched). It needs, inside the game directory:
   - `GameAssembly.dll`

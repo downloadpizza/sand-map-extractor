@@ -71,6 +71,9 @@ def main():
     ap.add_argument("--dune-seed", type=int, default=1337, help="phase seed for the ISLAND-biome dune field")
     ap.add_argument("--dune-amp", type=float, default=1.0, help="scale on the data-derived dune amplitude")
     ap.add_argument("--no-dune", action="store_true", help="sand = poiHeight relief only (flat sea-level pad)")
+    ap.add_argument("--keep-hidden-materials", action="store_true",
+                    help="do NOT drop the materials listed in data/material_hidden.json "
+                         "(diagnostic: shows what that list is actually removing)")
     ap.add_argument("--list", action="store_true", help="print the discovered locations and exit")
     args = ap.parse_args()
 
@@ -129,7 +132,8 @@ def main():
 
     if "glb" in stages:
         print("[glb] baking glTF…", flush=True)
-        glb.bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, args.out, reduce=args.reduce)
+        glb.bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, args.out, reduce=args.reduce,
+                     keep_hidden=args.keep_hidden_materials)
 
     if "spawns" in stages:
         print("[spawns] building spawner/loot table…", flush=True)

@@ -5,6 +5,9 @@
 # serve.py uses only the standard library. These are for the extraction step (extract.py).
 
 UnityPy>=1.20        # Unity asset-bundle reader + IL2CPP TypeTreeGenerator
+TypeTreeGeneratorAPI  # required by UnityPy>=1.25 to read IL2CPP type trees; it does NOT
+                      # pull this in itself, and without it UnityPy raises
+                      # "ImportError: TypeTreeGeneratorAPI isn't installed!" on first read
 numpy>=1.24          # all geometry / heightmap math
 Pillow>=9.0          # image handling (pulled in by the object classifier)
-fast-simplification>=0.1.7   # QEM mesh decimation for the base terrain
+pyfqmr>=0.5.0        # QEM decimation WITH preserve_border (see pipeline/glb.py:qem_decimate)
