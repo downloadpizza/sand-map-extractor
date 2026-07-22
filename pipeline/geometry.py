@@ -102,11 +102,13 @@ def prefab_meshes(go, fails=None, want_mats=False):
     `fails` (optional list) collects (reason, detail) for MeshFilters whose mesh won't load.
     """
     out, seen = [], set()
+    lod_skip = set()          # MeshRenderer path-ids that belong to LOD1+ of some LODGroup
 
     def walk(g, world):
         T = None
         mfilter = None
         mats = []
+        mrend = None
         for c in g.m_Components:
             try:
                 co = c.read()
@@ -117,9 +119,28 @@ def prefab_meshes(go, fails=None, want_mats=False):
                 T = co
             elif r.type.name == "MeshFilter":
                 mfilter = co
-            elif r.type.name == "MeshRenderer" and want_mats:
-                mats = [getattr(mp, "m_PathID", 0) for mp in (getattr(co, "m_Materials", None) or [])]
-        if mfilter is not None:                    # resolve the mesh after the whole component scan
+            elif r.type.name == "MeshRenderer":
+                mrend = r.path_id
+                if want_mats:
+                    mats = [getattr(mp, "m_PathID", 0)
+                            for mp in (getattr(co, "m_Materials", None) or [])]
+            elif r.type.name == "LODGroup":
+                # Unity records LOD membership structurally, per renderer. That is the only
+                # trustworthy source here: the _LOD<n> convention is on the GameObject, not on
+                # the Mesh asset LOD_RE inspects, and it is not applied consistently. Every
+                # level below LOD0 -- including the billboard/impostor level flagged by
+                # m_LastLODIsBillboard -- is geometry the game never shows at full detail, and
+                # is co-located with LOD0, so baking it stacks overlapping duplicates.
+                for lvl, lod in enumerate(getattr(co, "m_LODs", None) or []):
+                    if lvl == 0:
+                        continue
+                    for lr in (getattr(lod, "renderers", None) or []):
+                        pid = getattr(getattr(lr, "renderer", None), "m_PathID", None)
+                        if pid:
+                            lod_skip.add(pid)
+        # A LODGroup sits on an ancestor of the levels it governs, so lod_skip is always
+        # populated before the LOD children are reached by this depth-first walk.
+        if mfilter is not None and mrend not in lod_skip:
             m = getattr(mfilter, "m_Mesh", None)
             if m is None:
                 if fails is not None:
