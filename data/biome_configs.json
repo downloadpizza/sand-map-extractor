@@ -1,0 +1,1878 @@
+{
+ "DesertRocksBiomeConfig": {
+  "conf_desertRocksBiome": {
+   "_class": "DesertRocksBiomeConfig",
+   "poiPercent": 0.5,
+   "rocksDensity": 5,
+   "rocksOffset": 300.0,
+   "rock": {
+    "m_FileID": 3,
+    "m_PathID": 484955852031880516
+   },
+   "_odin_roots": {
+    "voronoiDunesConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 500.0,
+      "octaves": 1,
+      "persistance": 0.5,
+      "lacunarity": 0.5,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 10.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 30.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1200.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 100.0,
+      "y": 103.0
+     },
+     "height": 25.0,
+     "noiseImpact": 25.0
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "WorldConfig": {
+  "conf_worldConf_test": {
+   "_class": "WorldConfig",
+   "fortsAmount": 0,
+   "dangerNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.5,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "islandBiomes": [
+    9
+   ],
+   "dropBiomes": [
+    5
+   ],
+   "extractionBiomes": [
+    6
+   ],
+   "globalHeightOffset": 100.0,
+   "elevationStep": 80.0,
+   "biomeBorder": 0.30000001192092896,
+   "biomeNoisePower": 450.0,
+   "elevationBorderNoise": {
+    "scale": 280.0,
+    "octaves": 5,
+    "persistance": 0.5,
+    "lacunarity": 0.20000000298023224,
+    "domainWarpForce": 0.0,
+    "domainWarpAmount": 0
+   },
+   "elevationNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.4000000059604645,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "_odin_roots": {
+    "worldConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Map.Generation.Strategies.Single.SingleWorldGeneratorStrategyConfig",
+     "contractPercentage": 0.5,
+     "createDropBiome": false
+    },
+    "biomes": {
+     "$id": 1,
+     "$type": "System.Collections.Generic.Dictionary`2[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+     "comparer": {
+      "$id": 2,
+      "$type": "System.Collections.Generic.EnumEqualityComparer`1[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+      "$items": [
+       []
+      ]
+     },
+     "$items": [
+      [
+       {
+        "$k": 0,
+        "$v": {
+         "$id": 3,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 4,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 7
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 1,
+        "$v": {
+         "$id": 5,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 6,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 7
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 2,
+        "$v": {
+         "$id": 7,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 8,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 7
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "_odin_complete": true
+  },
+  "conf_worldConf_biomeTest": {
+   "_class": "WorldConfig",
+   "fortsAmount": 0,
+   "dangerNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.5,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "islandBiomes": [
+    9
+   ],
+   "dropBiomes": [
+    5
+   ],
+   "extractionBiomes": [
+    6
+   ],
+   "globalHeightOffset": 0.0,
+   "elevationStep": 50.0,
+   "biomeBorder": 0.30000001192092896,
+   "biomeNoisePower": 450.0,
+   "elevationBorderNoise": {
+    "scale": 280.0,
+    "octaves": 5,
+    "persistance": 0.5,
+    "lacunarity": 0.20000000298023224,
+    "domainWarpForce": 0.0,
+    "domainWarpAmount": 0
+   },
+   "elevationNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.4000000059604645,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "_odin_roots": {
+    "worldConfig": null,
+    "biomes": {
+     "$id": 0,
+     "$type": "System.Collections.Generic.Dictionary`2[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+     "comparer": {
+      "$id": 1,
+      "$type": "System.Collections.Generic.EnumEqualityComparer`1[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+      "$items": [
+       []
+      ]
+     },
+     "$items": [
+      [
+       {
+        "$k": 0,
+        "$v": {
+         "$id": 2,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 3,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 3
+           },
+           {
+            "$id": 4,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 2,
+            "probability": 4
+           },
+           {
+            "$id": 5,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 8,
+            "probability": 3
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 1,
+        "$v": {
+         "$id": 6,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 7,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 5
+           },
+           {
+            "$id": 8,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 3,
+            "probability": 5
+           },
+           {
+            "$id": 9,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 1,
+            "probability": 5
+           },
+           {
+            "$id": 10,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 8,
+            "probability": 5
+           },
+           {
+            "$id": 11,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 7,
+            "probability": 3
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 2,
+        "$v": {
+         "$id": 12,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 13,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 3,
+            "probability": 2
+           },
+           {
+            "$id": 14,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 4,
+            "probability": 4
+           },
+           {
+            "$id": 15,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 1,
+            "probability": 1
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "_odin_complete": true
+  },
+  "conf_worldConf_oneIsland": {
+   "_class": "WorldConfig",
+   "fortsAmount": 0,
+   "dangerNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.5,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "islandBiomes": [
+    9
+   ],
+   "dropBiomes": [
+    5
+   ],
+   "extractionBiomes": [
+    6
+   ],
+   "globalHeightOffset": 110.0,
+   "elevationStep": 50.0,
+   "biomeBorder": 0.30000001192092896,
+   "biomeNoisePower": 450.0,
+   "elevationBorderNoise": {
+    "scale": 280.0,
+    "octaves": 5,
+    "persistance": 0.5,
+    "lacunarity": 0.20000000298023224,
+    "domainWarpForce": 0.0,
+    "domainWarpAmount": 0
+   },
+   "elevationNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.4000000059604645,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "_odin_roots": {
+    "worldConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Map.Generation.Strategies.Round.RoundWorldGeneratorStrategyConfig",
+     "outerRadius": 5,
+     "extractionRadius": 2,
+     "islandsAmount": {
+      "$type": "Unity.Mathematics.int2",
+      "x": 2,
+      "y": 2
+     },
+     "dropZonesAmount": {
+      "$type": "Unity.Mathematics.int2",
+      "x": 2,
+      "y": 3
+     },
+     "dropZonesPercentage": 0.800000011920929,
+     "padding": 1000.0,
+     "contractPercentage": 0.10000000149011612
+    },
+    "biomes": {
+     "$id": 1,
+     "$type": "System.Collections.Generic.Dictionary`2[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+     "comparer": {
+      "$id": 2,
+      "$type": "System.Collections.Generic.EnumEqualityComparer`1[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+      "$items": [
+       []
+      ]
+     },
+     "$items": [
+      [
+       {
+        "$k": 0,
+        "$v": {
+         "$id": 3,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 4,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 3
+           },
+           {
+            "$id": 5,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 1,
+            "probability": 3
+           },
+           {
+            "$id": 6,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 8,
+            "probability": 3
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 1,
+        "$v": {
+         "$id": 7,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 8,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 3
+           },
+           {
+            "$id": 9,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 1,
+            "probability": 3
+           },
+           {
+            "$id": 10,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 8,
+            "probability": 3
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 2,
+        "$v": {
+         "$id": 11,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 12,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 3
+           },
+           {
+            "$id": 13,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 1,
+            "probability": 3
+           },
+           {
+            "$id": 14,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 8,
+            "probability": 3
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "_odin_complete": true
+  },
+  "conf_worldConf_main": {
+   "_class": "WorldConfig",
+   "fortsAmount": 4,
+   "dangerNoise": {
+    "scale": 6.130000114440918,
+    "octaves": 4,
+    "persistance": 0.5,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "islandBiomes": [
+    9
+   ],
+   "dropBiomes": [
+    5
+   ],
+   "extractionBiomes": [
+    6
+   ],
+   "globalHeightOffset": 100.0,
+   "elevationStep": 50.0,
+   "biomeBorder": 0.30000001192092896,
+   "biomeNoisePower": 250.0,
+   "elevationBorderNoise": {
+    "scale": 280.0,
+    "octaves": 5,
+    "persistance": 0.5,
+    "lacunarity": 0.20000000298023224,
+    "domainWarpForce": 0.0,
+    "domainWarpAmount": 0
+   },
+   "elevationNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.4000000059604645,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "_odin_roots": {
+    "worldConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Map.Generation.Strategies.Graph.GraphWorldGenerationStrategyConfig",
+     "startingDimensions": {
+      "$type": "UnityEngine.Vector2",
+      "$items": [
+       10000.0,
+       10000.0
+      ]
+     },
+     "startingNodesAmount": 14,
+     "extraNodesAmount": 7,
+     "startingConnectionsAmount": 1,
+     "threshHold": 0.5,
+     "attractRadius": 3000.0,
+     "attractForce": 10.0,
+     "pushRadius": 3000.0,
+     "pushForce": 10.0,
+     "padding": 4000.0,
+     "supportingNodesMinDistance": 1000.0,
+     "supportingNodesMaxDistance": 2500.0,
+     "densityScanRadius": 4000.0,
+     "nearFinalExtractionsAmount": 1,
+     "extractionsAmount": 4,
+     "dropZonesAmount": 15
+    },
+    "biomes": {
+     "$id": 1,
+     "$type": "System.Collections.Generic.Dictionary`2[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+     "comparer": {
+      "$id": 2,
+      "$type": "System.Collections.Generic.EnumEqualityComparer`1[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+      "$items": [
+       []
+      ]
+     },
+     "$items": [
+      [
+       {
+        "$k": 0,
+        "$v": {
+         "$id": 3,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 4,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 4,
+            "probability": 6
+           },
+           {
+            "$id": 5,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 3,
+            "probability": 2
+           },
+           {
+            "$id": 6,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 1,
+            "probability": 5
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 1,
+        "$v": {
+         "$id": 7,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 8,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 2,
+            "probability": 12
+           },
+           {
+            "$id": 9,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 1,
+            "probability": 2
+           },
+           {
+            "$id": 10,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 12
+           },
+           {
+            "$id": 11,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 12,
+            "probability": 2
+           },
+           {
+            "$id": 12,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 10,
+            "probability": 8
+           },
+           {
+            "$id": 13,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 8,
+            "probability": 12
+           },
+           {
+            "$id": 14,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 13,
+            "probability": 4
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 2,
+        "$v": {
+         "$id": 15,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 16,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 3,
+            "probability": 3
+           },
+           {
+            "$id": 17,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 10,
+            "probability": 4
+           },
+           {
+            "$id": 18,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 11,
+            "probability": 7
+           },
+           {
+            "$id": 19,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 13,
+            "probability": 4
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "_odin_complete": true
+  },
+  "conf_worldConf_dev": {
+   "_class": "WorldConfig",
+   "fortsAmount": 0,
+   "dangerNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.5,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "islandBiomes": [
+    9
+   ],
+   "dropBiomes": [
+    5
+   ],
+   "extractionBiomes": [
+    6
+   ],
+   "globalHeightOffset": 100.0,
+   "elevationStep": 80.0,
+   "biomeBorder": 0.30000001192092896,
+   "biomeNoisePower": 450.0,
+   "elevationBorderNoise": {
+    "scale": 280.0,
+    "octaves": 5,
+    "persistance": 0.5,
+    "lacunarity": 0.20000000298023224,
+    "domainWarpForce": 0.0,
+    "domainWarpAmount": 0
+   },
+   "elevationNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.4000000059604645,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "_odin_roots": {
+    "worldConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Map.Generation.Strategies.Single.SingleWorldGeneratorStrategyConfig",
+     "contractPercentage": 0.5,
+     "createDropBiome": false
+    },
+    "biomes": {
+     "$id": 1,
+     "$type": "System.Collections.Generic.Dictionary`2[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+     "comparer": {
+      "$id": 2,
+      "$type": "System.Collections.Generic.EnumEqualityComparer`1[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+      "$items": [
+       []
+      ]
+     },
+     "$items": [
+      [
+       {
+        "$k": 0,
+        "$v": {
+         "$id": 3,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 4,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 7
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 1,
+        "$v": {
+         "$id": 5,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 6,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 7
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 2,
+        "$v": {
+         "$id": 7,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 8,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 7
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "_odin_complete": true
+  },
+  "conf_worldConf_animator": {
+   "_class": "WorldConfig",
+   "fortsAmount": 0,
+   "dangerNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.5,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "islandBiomes": [
+    9
+   ],
+   "dropBiomes": [
+    5
+   ],
+   "extractionBiomes": [
+    6
+   ],
+   "globalHeightOffset": 100.0,
+   "elevationStep": 80.0,
+   "biomeBorder": 0.30000001192092896,
+   "biomeNoisePower": 450.0,
+   "elevationBorderNoise": {
+    "scale": 280.0,
+    "octaves": 5,
+    "persistance": 0.5,
+    "lacunarity": 0.20000000298023224,
+    "domainWarpForce": 0.0,
+    "domainWarpAmount": 0
+   },
+   "elevationNoise": {
+    "scale": 6.550000190734863,
+    "octaves": 4,
+    "persistance": 0.4000000059604645,
+    "lacunarity": 1.0,
+    "domainWarpForce": 5.0,
+    "domainWarpAmount": 1
+   },
+   "_odin_roots": {
+    "worldConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Map.Generation.Strategies.Single.SingleWorldGeneratorStrategyConfig",
+     "contractPercentage": 0.5,
+     "createDropBiome": false
+    },
+    "biomes": {
+     "$id": 1,
+     "$type": "System.Collections.Generic.Dictionary`2[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+     "comparer": {
+      "$id": 2,
+      "$type": "System.Collections.Generic.EnumEqualityComparer`1[[Hologryph.Sand.Shared.World.Map.Biomes.BiomeDanger",
+      "$items": [
+       []
+      ]
+     },
+     "$items": [
+      [
+       {
+        "$k": 0,
+        "$v": {
+         "$id": 3,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 4,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 7
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 1,
+        "$v": {
+         "$id": 5,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 6,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 7
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       },
+       {
+        "$k": 2,
+        "$v": {
+         "$id": 7,
+         "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+         "$items": [
+          [
+           {
+            "$id": 8,
+            "$type": "Hologryph.Sand.Shared.World.Configuration.BiomeProbabilityConfig",
+            "biome": 0,
+            "probability": 7
+           }
+          ]
+         ]
+        },
+        "$items": [
+         null
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "DesertColumnsBiomeConfig": {
+  "conf_desertColumnsBiome": {
+   "_class": "DesertColumnsBiomeConfig",
+   "poiPercent": 0.5,
+   "columnsDensity": 13,
+   "columnsOffset": 700.0,
+   "column": {
+    "m_FileID": 3,
+    "m_PathID": -2574671974948608244
+   },
+   "_odin_roots": {
+    "voronoiDunesConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 500.0,
+      "octaves": 1,
+      "persistance": 0.5,
+      "lacunarity": 0.5,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 10.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 60.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1400.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 170.0,
+      "y": 173.0
+     },
+     "height": 32.0,
+     "noiseImpact": 45.0
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "ExtractionBiomeConfig": {
+  "conf_extractionBiome": {
+   "_class": "ExtractionBiomeConfig",
+   "poiPercent": 1.0,
+   "extractionPois": [
+    {
+     "m_FileID": 2,
+     "m_PathID": 4613630893875054438
+    },
+    {
+     "m_FileID": 2,
+     "m_PathID": 6737155876476391734
+    }
+   ],
+   "_odin_roots": {
+    "voronoiDunesConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 0.0,
+      "octaves": 0,
+      "persistance": 0.0,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 0.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 30.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1000.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 170.0,
+      "y": 173.0
+     },
+     "height": 15.0,
+     "noiseImpact": 25.0
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "VoronoiDuneSeaBiomeConfig": {
+  "conf_wideDuneSeaBiome": {
+   "_class": "VoronoiDuneSeaBiomeConfig",
+   "poiPercent": 0.5,
+   "_odin_roots": {
+    "voronoiDunesConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 500.0,
+      "octaves": 1,
+      "persistance": 0.5,
+      "lacunarity": 0.5,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 10.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 60.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1400.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 170.0,
+      "y": 173.0
+     },
+     "height": 32.0,
+     "noiseImpact": 45.0
+    }
+   },
+   "_odin_complete": true
+  },
+  "conf_islandBiome": {
+   "_class": "VoronoiDuneSeaBiomeConfig",
+   "poiPercent": 0.75,
+   "_odin_roots": {
+    "voronoiDunesConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 0.0,
+      "octaves": 0,
+      "persistance": 0.0,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 0.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 30.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1000.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 170.0,
+      "y": 173.0
+     },
+     "height": 45.0,
+     "noiseImpact": 25.0
+    }
+   },
+   "_odin_complete": true
+  },
+  "conf_duneSeaBiome": {
+   "_class": "VoronoiDuneSeaBiomeConfig",
+   "poiPercent": 0.5,
+   "_odin_roots": {
+    "voronoiDunesConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 500.0,
+      "octaves": 1,
+      "persistance": 0.5,
+      "lacunarity": 0.5,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 10.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 30.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1200.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 100.0,
+      "y": 103.0
+     },
+     "height": 25.0,
+     "noiseImpact": 25.0
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "DropBiomeConfig": {
+  "conf_dropBiome": {
+   "_class": "DropBiomeConfig",
+   "poiPercent": 1.0,
+   "dropPois": [
+    {
+     "m_FileID": 2,
+     "m_PathID": -7242790565150428066
+    },
+    {
+     "m_FileID": 2,
+     "m_PathID": 7078029446942776293
+    },
+    {
+     "m_FileID": 2,
+     "m_PathID": -6402701669635349766
+    }
+   ],
+   "_odin_roots": {
+    "voronoiDunesConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 0.0,
+      "octaves": 0,
+      "persistance": 0.0,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 0.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 30.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1000.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 170.0,
+      "y": 173.0
+     },
+     "height": 15.0,
+     "noiseImpact": 25.0
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "MegaDunesBiomeConfig": {
+  "conf_megaDunesBiome": {
+   "_class": "MegaDunesBiomeConfig",
+   "poiPercent": 0.5,
+   "maxGlobalHeight": 170.0,
+   "heightNoise": {
+    "scale": 700.0,
+    "octaves": 8,
+    "persistance": 0.30000001192092896,
+    "lacunarity": 1.7999999523162842,
+    "domainWarpForce": 100.0,
+    "domainWarpAmount": 3
+   },
+   "_odin_roots": {
+    "textureDunes": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.DuneSeaConfig",
+     "distortionNoiseSettings": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 0.0,
+      "octaves": 0,
+      "persistance": 0.0,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "layers": {
+      "$id": 1,
+      "$type": "System.Collections.Generic.List`1[[Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.DuneSeaConfig+DuneLayerConfig",
+      "$items": [
+       [
+        {
+         "$id": 2,
+         "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.DuneSeaConfig+DuneLayerConfig",
+         "height": 20.0,
+         "size": 400,
+         "angle": 45.0,
+         "shift": 0.0,
+         "gapWidth": 0.10000000149011612,
+         "windwardWidth": 0.6000000238418579,
+         "heightNoise": {
+          "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+          "scale": 0.0,
+          "octaves": 0,
+          "persistance": 0.0,
+          "lacunarity": 0.0,
+          "domainWarpForce": 0.0,
+          "domainWarpAmount": 0
+         }
+        },
+        {
+         "$id": 3,
+         "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.DuneSeaConfig+DuneLayerConfig",
+         "height": 10.0,
+         "size": 200,
+         "angle": 45.0,
+         "shift": 100.0,
+         "gapWidth": 0.10000000149011612,
+         "windwardWidth": 0.6000000238418579,
+         "heightNoise": {
+          "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+          "scale": 0.0,
+          "octaves": 0,
+          "persistance": 0.0,
+          "lacunarity": 0.0,
+          "domainWarpForce": 0.0,
+          "domainWarpAmount": 0
+         }
+        },
+        {
+         "$id": 4,
+         "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.DuneSeaConfig+DuneLayerConfig",
+         "height": 5.0,
+         "size": 100,
+         "angle": 45.0,
+         "shift": 100.0,
+         "gapWidth": 0.10000000149011612,
+         "windwardWidth": 0.6000000238418579,
+         "heightNoise": {
+          "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+          "scale": 0.0,
+          "octaves": 0,
+          "persistance": 0.0,
+          "lacunarity": 0.0,
+          "domainWarpForce": 0.0,
+          "domainWarpAmount": 0
+         }
+        }
+       ]
+      ]
+     }
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "RocksBiomeConfig": {
+  "conf_rocksBiome": {
+   "_class": "RocksBiomeConfig",
+   "poiPercent": 0.5,
+   "maxGlobalHeight": 200.0,
+   "heightNoise": {
+    "scale": 300.0,
+    "octaves": 8,
+    "persistance": 0.38199999928474426,
+    "lacunarity": 2.0999999046325684,
+    "domainWarpForce": 100.0,
+    "domainWarpAmount": 2
+   },
+   "softNoise": {
+    "scale": 70.0,
+    "octaves": 3,
+    "persistance": 0.527999997138977,
+    "lacunarity": 2.0,
+    "domainWarpForce": 100.0,
+    "domainWarpAmount": 0
+   },
+   "softRemap": {
+    "x": 0.10000000149011612,
+    "y": 0.800000011920929
+   },
+   "largeTerraceCount": 7,
+   "largeTerraceShape": 0.30000001192092896,
+   "smallTerraceCount": 10,
+   "smallTerraceShape": 0.5,
+   "rocksPerChunk": 6,
+   "rock": {
+    "m_FileID": 3,
+    "m_PathID": -9036361275033532659
+   },
+   "rocksDensity": 25,
+   "rocksOffset": 0.0
+  }
+ },
+ "MineFieldBiomeConfig": {
+  "conf_mineFieldBiome": {
+   "_class": "MineFieldBiomeConfig",
+   "poiPercent": 0.5,
+   "minesDensity": 6,
+   "minesOffset": 25.0,
+   "mine": {
+    "m_FileID": 3,
+    "m_PathID": 4640302178874399014
+   },
+   "_odin_roots": {
+    "voronoiDunesConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 500.0,
+      "octaves": 1,
+      "persistance": 0.5,
+      "lacunarity": 0.5,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 10.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 30.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1200.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 100.0,
+      "y": 103.0
+     },
+     "height": 25.0,
+     "noiseImpact": 25.0
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "SaltPlainBiomeConfig": {
+  "conf_saltPlainBiome": {
+   "_class": "SaltPlainBiomeConfig",
+   "poiPercent": 0.5,
+   "level": 40.0
+  }
+ },
+ "LivingSandNestBiomeConfig": {
+  "conf_livingSandNestBiome": {
+   "_class": "LivingSandNestBiomeConfig",
+   "poiPercent": 1.0,
+   "_odin_roots": {
+    "duneSeaConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 0.0,
+      "octaves": 0,
+      "persistance": 0.0,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 0.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 30.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1000.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 170.0,
+      "y": 173.0
+     },
+     "height": 15.0,
+     "noiseImpact": 25.0
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "MegaCoralsTerrainFeatureConfig": {
+  "conf_megaCoralsTerrainFeature": {
+   "_class": "MegaCoralsTerrainFeatureConfig",
+   "ridgeBrush": {
+    "m_FileID": 3,
+    "m_PathID": -7927408168633381956
+   },
+   "step": 150.0,
+   "randomOffset": 0.0
+  }
+ },
+ "AurogenCrystalsBiomeConfig": {
+  "conf_aurogenCrystalsBiome": {
+   "_class": "AurogenCrystalsBiomeConfig",
+   "poiPercent": 0.5,
+   "crystalsDensity": 8,
+   "crystalsOffset": 15.0,
+   "crystal": {
+    "m_FileID": 3,
+    "m_PathID": 5955559503580371552
+   },
+   "maxGlobalHeight": 8.0,
+   "heightNoise": {
+    "scale": 70.0,
+    "octaves": 8,
+    "persistance": 0.38199999928474426,
+    "lacunarity": 2.0999999046325684,
+    "domainWarpForce": 100.0,
+    "domainWarpAmount": 1
+   },
+   "softNoise": {
+    "scale": 90.0,
+    "octaves": 5,
+    "persistance": 0.527999997138977,
+    "lacunarity": 2.0,
+    "domainWarpForce": 100.0,
+    "domainWarpAmount": 0
+   },
+   "softRemap": {
+    "x": 0.10000000149011612,
+    "y": 0.800000011920929
+   },
+   "largeTerraceCount": 3,
+   "largeTerraceShape": 0.30000001192092896,
+   "smallTerraceCount": 10,
+   "smallTerraceShape": 0.5,
+   "softNoisePower": 17.0,
+   "_odin_roots": {
+    "voronoiDunesConfig": {
+     "$id": 0,
+     "$type": "Hologryph.Sand.Shared.World.Ground.Generation.HeightMaps.Biomes.Samplers.VoronoiDunesConfig",
+     "heightNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 500.0,
+      "octaves": 1,
+      "persistance": 0.5,
+      "lacunarity": 0.5,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "heightScale": 10.0,
+     "distortionNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 30.0,
+      "octaves": 3,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.5270000100135803,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleNoise": {
+      "$type": "Hologryph.Sand.Shared.World.Map.Math.Perlin.PerlinNoise+NoiseSettings",
+      "scale": 1200.0,
+      "octaves": 1,
+      "persistance": 0.5270000100135803,
+      "lacunarity": 0.0,
+      "domainWarpForce": 0.0,
+      "domainWarpAmount": 0
+     },
+     "scaleMinMax": {
+      "$type": "Unity.Mathematics.float2",
+      "x": 100.0,
+      "y": 103.0
+     },
+     "height": 25.0,
+     "noiseImpact": 25.0
+    }
+   },
+   "_odin_complete": true
+  }
+ },
+ "MountainsTerrainFeatureConfig": {
+  "conf_mountainsTerrainFeature": {
+   "_class": "MountainsTerrainFeatureConfig",
+   "brush": {
+    "m_FileID": 3,
+    "m_PathID": -9036361275033532659
+   },
+   "step": 130.0,
+   "randomOffset": 30.0
+  }
+ },
+ "MegaCoralsBiomeConfig": {
+  "conf_megaCoralsBiome": {
+   "_class": "MegaCoralsBiomeConfig",
+   "poiPercent": 0.5,
+   "maxGlobalHeight": 18.0,
+   "heightNoise": {
+    "scale": 150.0,
+    "octaves": 8,
+    "persistance": 0.3330000042915344,
+    "lacunarity": 2.5,
+    "domainWarpForce": 200.0,
+    "domainWarpAmount": 1
+   },
+   "coralsBrush": {
+    "m_FileID": 3,
+    "m_PathID": -7927408168633381956
+   },
+   "coralsDensity": 17,
+   "corralsOffset": 70.0
+  }
+ },
+ "WorldSetup": {
+  "conf_worldSetup_biomeTest": {
+   "_class": "WorldSetup",
+   "worldConfig": {
+    "m_FileID": 2,
+    "m_PathID": -5676609923201818904
+   },
+   "worldDesignedEnvironmentConfigBehaviour": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "islandsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "eventsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "poiRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "contractsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "fortsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "contractsConfig": {
+    "m_FileID": 2,
+    "m_PathID": -8168340861596790190
+   }
+  },
+  "conf_worldSetup_dev": {
+   "_class": "WorldSetup",
+   "worldConfig": {
+    "m_FileID": 2,
+    "m_PathID": 5055624613030158331
+   },
+   "worldDesignedEnvironmentConfigBehaviour": {
+    "m_FileID": 2,
+    "m_PathID": 8658699003705522533
+   },
+   "islandsRoster": {
+    "m_FileID": 4,
+    "m_PathID": -4988326283035451796
+   },
+   "eventsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "poiRoster": {
+    "m_FileID": 4,
+    "m_PathID": -727189014379089622
+   },
+   "contractsRoster": {
+    "m_FileID": 4,
+    "m_PathID": -3778664213828712220
+   },
+   "fortsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "contractsConfig": {
+    "m_FileID": 2,
+    "m_PathID": -8168340861596790190
+   }
+  },
+  "conf_worldSetup_test": {
+   "_class": "WorldSetup",
+   "worldConfig": {
+    "m_FileID": 2,
+    "m_PathID": -7303751768129872673
+   },
+   "worldDesignedEnvironmentConfigBehaviour": {
+    "m_FileID": 2,
+    "m_PathID": 8658699003705522533
+   },
+   "islandsRoster": {
+    "m_FileID": 4,
+    "m_PathID": 1604660598322194678
+   },
+   "eventsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "poiRoster": {
+    "m_FileID": 4,
+    "m_PathID": -727189014379089622
+   },
+   "contractsRoster": {
+    "m_FileID": 4,
+    "m_PathID": -3778664213828712220
+   },
+   "fortsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "contractsConfig": {
+    "m_FileID": 2,
+    "m_PathID": -8168340861596790190
+   }
+  },
+  "conf_worldSetup_main": {
+   "_class": "WorldSetup",
+   "worldConfig": {
+    "m_FileID": 2,
+    "m_PathID": 167017373403594985
+   },
+   "worldDesignedEnvironmentConfigBehaviour": {
+    "m_FileID": 2,
+    "m_PathID": 3890697457592060124
+   },
+   "islandsRoster": {
+    "m_FileID": 4,
+    "m_PathID": 1483989106040004095
+   },
+   "eventsRoster": {
+    "m_FileID": 4,
+    "m_PathID": -519381935721621490
+   },
+   "poiRoster": {
+    "m_FileID": 4,
+    "m_PathID": 1795637723319649053
+   },
+   "contractsRoster": {
+    "m_FileID": 4,
+    "m_PathID": 6702120889909722675
+   },
+   "fortsRoster": {
+    "m_FileID": 4,
+    "m_PathID": -8562632074326114468
+   },
+   "contractsConfig": {
+    "m_FileID": 2,
+    "m_PathID": -8168340861596790190
+   }
+  },
+  "conf_worldSetup_animator": {
+   "_class": "WorldSetup",
+   "worldConfig": {
+    "m_FileID": 0,
+    "m_PathID": 7365393357696842899
+   },
+   "worldDesignedEnvironmentConfigBehaviour": {
+    "m_FileID": 0,
+    "m_PathID": -3855095211626867010
+   },
+   "islandsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 432161751191329742
+   },
+   "eventsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "poiRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "contractsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "fortsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "contractsConfig": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  "conf_worldSetup_oneIsland": {
+   "_class": "WorldSetup",
+   "worldConfig": {
+    "m_FileID": 2,
+    "m_PathID": -2383071221140121286
+   },
+   "worldDesignedEnvironmentConfigBehaviour": {
+    "m_FileID": 2,
+    "m_PathID": 3890697457592060124
+   },
+   "islandsRoster": {
+    "m_FileID": 4,
+    "m_PathID": -6323519969398469060
+   },
+   "eventsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "poiRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "contractsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "fortsRoster": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "contractsConfig": {
+    "m_FileID": 2,
+    "m_PathID": -8168340861596790190
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+# sand3d extraction pipeline dependencies (Python 3.9+).
+# Install:  python -m venv venv && venv/bin/pip install -r requirements.txt
+#
+# The viewer itself (viewer/index.html + viewer/serve.py) needs NOTHING from this list —
+# serve.py uses only the standard library. These are for the extraction step (extract.py).
+
+UnityPy>=1.20        # Unity asset-bundle reader + IL2CPP TypeTreeGenerator
+numpy>=1.24          # all geometry / heightmap math
+Pillow>=9.0          # image handling (pulled in by the object classifier)
+fast-simplification>=0.1.7   # QEM mesh decimation for the base terrain

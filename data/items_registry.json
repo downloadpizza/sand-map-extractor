@@ -1,0 +1,823 @@
+{
+ "_source": "CheatItemDefinitionsData.Items (List<ItemDefinition>) — the authoritative item registry; names/descriptions from I2 localization. An entry is present iff the game defines it as a real ItemDefinition.",
+ "_count": 117,
+ "items": {
+  "item_shotgun": {
+   "name": "Pepper Mill Shotgun",
+   "type": "WEAPON",
+   "storageStack": 5,
+   "shortDescription": "Type: Shotgun\nCaliber: 12 GA\nMagazine: 3 rounds\nRange: Very Short\nReloading Speed: Medium",
+   "description": "The custom O'Donnel 12 GA shotgun that was called the \"Pepper Mill\" because of it rotating barrels. \"Give 'Em Some Pepper!\""
+  },
+  "item_shotgunAmmo": {
+   "name": "12 GA Ammo",
+   "type": "AMMO",
+   "storageStack": 1000,
+   "shortDescription": "Type: Ammo\nCaliber: 12 GA\nSuitable for: Shotguns",
+   "description": "Basic buckshot ammo used by all shotguns. Manufactured by SGOW."
+  },
+  "item_semiAutomaticPistol": {
+   "name": "Blitz 10R Pistol",
+   "type": "WEAPON",
+   "storageStack": 5,
+   "shortDescription": "Type: Semi-Automatic Pistol\nCaliber: 8 mm\nMagazine: 10 rounds\nRange: Medium\nReloading speed: High",
+   "description": "The O'Donnel \"Blitz\" 8 mm semi-automatic pistol. Swift and deadly. Highly effective in close quarters. Compensates for its low accuracy with a high fire rate."
+  },
+  "item_pistolAmmo": {
+   "name": "8x21 mm Ammo",
+   "type": "AMMO",
+   "storageStack": 2000,
+   "shortDescription": "Type: Ammo\nCaliber: 8 mm\nSuitable for: Pistols and revolvers",
+   "description": "Basic ammo used by most small firearms. Manufactured by SGOW."
+  },
+  "item_repeaterRifle": {
+   "name": "M82 Rifle",
+   "type": "WEAPON",
+   "storageStack": 5,
+   "shortDescription": "Type: Semi-Automatic Rifle\nCaliber: 9 mm\nMagazine: 6 rounds\nRange: High\nReloading Speed: Medium",
+   "description": "The SGOW M82 9 mm revolver rifle. Highly versatile like a Swiss Army knife. Quite slow when it comes to reloading."
+  },
+  "item_rifleAmmo": {
+   "name": "9x42 mm Ammo",
+   "type": "AMMO",
+   "storageStack": 1000,
+   "shortDescription": "Type: Ammo\nCaliber: 9 mm\nSuitable for: Rifles",
+   "description": "Ammo that is used by most infantry rifles. Manufactured by SGOW."
+  },
+  "RepairKit": {
+   "name": "Repair Kit",
+   "type": "UTILITY_CONSUMABLES",
+   "storageStack": 10,
+   "description": "If you've noticed that your trampler has more holes than it has walls, this is the right tool to use."
+  },
+  "MedKit": {
+   "name": "MedKit",
+   "type": "UTILITY_CONSUMABLES",
+   "storageStack": 50,
+   "shortDescription": "Type: Medical Supplies\nPurpose: Quick restoration of health\nFeatures: Allows for full restoration",
+   "description": "Whether it's a critical wound or a small scratch, the MedKit will fix it in no time."
+  },
+  "item_backpack01": {
+   "name": "Backpack",
+   "type": "BACKPACK",
+   "storageStack": 3,
+   "shortDescription": "Type: Gear\nPurpose: Extra space to carry things hands-free\nCapacity: X slots",
+   "description": "Your adventure companion: holds everything from guns to treasures!"
+  },
+  "item_energyBar": {
+   "name": "NZ Mk2 Energy Rod",
+   "type": "ENERGY",
+   "storageStack": 20,
+   "shortDescription": "Type: Fuel\nBase: Aurogen\nPurpose: Increases the reactor's stored energy level",
+   "description": "Your main source of energy. Put it in your reactor to keep the trampler working."
+  },
+  "Old_Jacket": {
+   "name": "Old Smuggler's Jacket",
+   "type": "ARMOR",
+   "storageStack": 10,
+   "shortDescription": "Type: Armor\nProtection: Physical, level 1\nFeatures: Regenerates over time",
+   "description": "The leather is sturdy enough to save you from a shot or two."
+  },
+  "item_c4Dynamite": {
+   "name": "Time Bomb",
+   "type": "RAID_EXPLOSIVES",
+   "storageStack": 20,
+   "shortDescription": "Type: Explosives\nFuse: Clockwork\nDamage: Moderate",
+   "description": "An incredibly serious argument that can open a lot of doors for you. Make sure to activate it before running away."
+  },
+  "item_sniperRifle": {
+   "name": "1874s Petros Sniper Rifle",
+   "type": "WEAPON",
+   "storageStack": 2,
+   "shortDescription": "Type: Heavy Rifle\nCaliber: 11 mm\nMagazine: 1 round\nRange: Very High\nReloading Speed: Low\nFeatures: Telescopic sight",
+   "description": "The Bartka \"Petros\" 11 mm sniper rifle. Equipped with a telescopic sight. Every shot counts that much more when you only have one shot available."
+  },
+  "item_sniperRifleAmmo": {
+   "name": "11x54 mm Ammo",
+   "type": "AMMO",
+   "storageStack": 120,
+   "shortDescription": "Type: Ammo\nCaliber: 11 mm\nSuitable for: Heavy rifles",
+   "description": "Basic ammo used by long-range rifles. Manufactured by SGOW."
+  },
+  "item_turretAmmo": {
+   "name": "80 mm Shell",
+   "type": "TURRET_AMMO",
+   "storageStack": 200,
+   "shortDescription": "Type: Shells\nCaliber: 80 mm\nSuitable for: Naval cannons",
+   "description": "A regular type of shell utilized by Naval Cannons."
+  },
+  "item_foodCan": {
+   "name": "Canned Food",
+   "type": "FOOD",
+   "storageStack": 100,
+   "shortDescription": "Type: Food\nFeatures:\n- When consumed, regenerates health;\n- When placed in the trampler's fridge or other storage, allows for quick respawning",
+   "description": "The amount of food on board the trampler determines the number of quick respawns available for the Crew. You also can just eat it to improve your well-being."
+  },
+  "item_pistolAmmo_Armor": {
+   "name": "8x21 mm FMJ Ammo",
+   "type": "AMMO",
+   "storageStack": 1000,
+   "shortDescription": "Type: Ammo\nCaliber: 8 mm\nSuitable for: Pistols and revolvers\nFeatures: Armor-piercing",
+   "description": "Special ammo used by most small firearms. Its full metal jacket makes it highly effective against armor. Manufactured by SGOW."
+  },
+  "item_rifleAmmo_Armor": {
+   "name": "9x42 mm FMJ Ammo",
+   "type": "AMMO",
+   "storageStack": 600,
+   "shortDescription": "Type: Ammo\nCaliber: 9 mm\nSuitable for: Rifles\nFeatures: Armor-piercing",
+   "description": "Special ammo for basic infantry rifles. Its full metal jacket makes it highly effective against armor. Manufactured by SGOW."
+  },
+  "item_smallCannonAmmo": {
+   "name": "40 mm Shell",
+   "type": "TURRET_AMMO",
+   "storageStack": 500,
+   "shortDescription": "Type: Shells\nCaliber: 40 mm\nSuitable for: Autocannons",
+   "description": "A smaller-caliber cannon shell utilized by autocannons."
+  },
+  "item_shotgunTurretAmmo": {
+   "name": "70 mm Shell",
+   "type": "TURRET_AMMO",
+   "storageStack": 200,
+   "shortDescription": "Type: Shells\nCaliber: 70 mm\nSuitable for: Shotgun Cannons",
+   "description": "Canister shot that contains a high number of small projectiles. Utilized by shotgun cannons."
+  },
+  "item_resourceMetal_t1": {
+   "name": "Mechanical Parts",
+   "type": "RESOURCE_T1",
+   "storageStack": 5000,
+   "shortDescription": "Type: Spare Parts\nPurpose: Crafting, trading, Tech Tree, tramplers",
+   "description": "Commonly used parts in heavy-duty machinery."
+  },
+  "item_resourceMetal_t2": {
+   "name": "Pneumatic Parts",
+   "type": "RESOURCE_T2",
+   "storageStack": 1000,
+   "shortDescription": "Type: Spare Parts\nPurpose: Crafting, trading, Tech Tree, tramplers",
+   "description": "Crucial elements in more sophisticated machinery."
+  },
+  "item_resourceMetal_t3": {
+   "name": "Computing Module",
+   "type": "RESOURCE_T3",
+   "storageStack": 50,
+   "shortDescription": "Type: Spare Parts\nPurpose: Crafting, trading, Tech Tree, tramplers",
+   "description": "These parts were used in the most technological marvels created by the brightest minds of the Empire."
+  },
+  "game_keyLockedBox": {
+   "name": "Box Key",
+   "type": "KEY",
+   "storageStack": 10,
+   "shortDescription": "Type: Key\nSuitable for: Locked boxes and crates\nFeatures: One-time use",
+   "description": "Looks suitable for a small lock, like those used on chests or boxes."
+  },
+  "item_coinCrown": {
+   "name": "Crowns",
+   "type": "MONEY",
+   "storageStack": 25000,
+   "shortDescription": "Type: Money\nPurpose: Crafting, trading, Tech Tree, tramplers",
+   "description": "The main currency here. Has a familiar face on it."
+  },
+  "item_smallValuables": {
+   "name": "Small Valuables",
+   "type": "SMALL_VALUABLE",
+   "storageStack": 2000,
+   "shortDescription": "Type: Valuables\nPurpose: Trading",
+   "description": "Some valuable knick-knacks left behind by the previous residents during the evacuation."
+  },
+  "item_valuablePapers": {
+   "name": "Valuable Papers",
+   "type": "SMALL_VALUABLE",
+   "storageStack": 1000,
+   "shortDescription": "Type: Valuables\nPurpose: Trading",
+   "description": "These papers might contain some information that can be sold to someone."
+  },
+  "item_wineBox": {
+   "name": "Crate of 1889 Chardonnay",
+   "type": "LARGE_VALUABLE",
+   "storageStack": 3,
+   "shortDescription": "Type: Valuables\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Wine from Sophie's best vineyards. It is well bought by snobs in Vienna."
+  },
+  "game_alarmLockBoxYellow": {
+   "name": "Box with Radio Beacon",
+   "type": "LARGE_VALUABLE",
+   "storageStack": 3,
+   "shortDescription": "Type: Crate\nPurpose: May contain lots of useful things\nFeatures: Requires a key; equipped with an alarm system",
+   "description": "This container is valuable!"
+  },
+  "game_alarmLockBoxGreen": {
+   "name": "Box with Radio Beacon",
+   "type": "LARGE_VALUABLE",
+   "storageStack": 3,
+   "shortDescription": "Type: Crate\nPurpose: May contain lots of useful things\nFeatures: Requires a key; equipped with alarm system",
+   "description": "This container is valuable!"
+  },
+  "game_alarmLockBoxBlack": {
+   "name": "Box with Radio Beacon",
+   "type": "LARGE_VALUABLE",
+   "storageStack": 3,
+   "shortDescription": "Type: Crate\nPurpose: May contain lots of useful things\nFeatures: Requires a key; equipped with an alarm system",
+   "description": "This container is valuable!"
+  },
+  "item_blackBox": {
+   "name": "Black Box",
+   "type": "LARGE_VALUABLE",
+   "storageStack": 3,
+   "shortDescription": "Type: Trip Data Recorder\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Incredibly valuable proof of your victory over someone."
+  },
+  "item_cannedFish": {
+   "name": "Canned Sea Deer XL",
+   "type": "LARGE_VALUABLE",
+   "storageStack": 3,
+   "shortDescription": "Type: Valuables\nPurpose: Trading, Tech Tree",
+   "description": "An XL-sized can of the famous Sea Deer, an exotic fish discovered by Sophie's first colonists."
+  },
+  "item_shotgunHandmade": {
+   "name": "Drobulet Shotgun",
+   "type": "WEAPON",
+   "storageStack": 10,
+   "shortDescription": "Type: Shotgun\nCaliber: 12 GA\nMagazine: 1 round\nRange: Very Short\nReloading Speed: Medium",
+   "description": "A makeshift 12 GA shotgun frequently used by Kaiser's Friends. They call it a \"Drobulet\" between each other."
+  },
+  "item_documentSafe": {
+   "name": "District Officer's Portable Safe",
+   "type": "LARGE_VALUABLE",
+   "storageStack": 3,
+   "shortDescription": "Type: Valuables\nPurpose: Trading, Tech Tree",
+   "description": "A safe that contains something very valuable that belonged to the District Officer. Considering how bureaucratic the Austro-Hungarians are, it's probably a bunch of documents."
+  },
+  "item_crystalHandles": {
+   "name": "Raw Aurogen Crystal",
+   "type": "LARGE_VALUABLE",
+   "storageStack": 3,
+   "shortDescription": "Type: Valuables\nPurpose: Crafting, trading, Tech Tree\n\nFeatures: Hazardous radiation",
+   "description": "A fragment of a strange crystal, ready for transport. Caution – radiation hazard."
+  },
+  "item_treasureShovel": {
+   "name": "Rusty Shovel",
+   "type": "UTILITY_CONSUMABLE",
+   "storageStack": 6,
+   "shortDescription": "Type: Tool\nPurpose: Dig up treasures\nFeatures: One-time use",
+   "description": "This shovel is in terrible condition and literally falls apart in your hands. However, according to the accounting journals, it seems that funds for its repair and maintenance were regularly allocated by the foreman."
+  },
+  "item_revolverSmall": {
+   "name": "EB \"Zseb\" Revolver",
+   "type": "WEAPON",
+   "storageStack": 10,
+   "shortDescription": "Type: Revolver\nCaliber: 8 mm\nMagazine: 6 rounds\nRange: Short\nReloading Speed: Low",
+   "description": "One of the cheapest 8 mm revolvers you can find on the grey market. Production – Eisenblut; sales – virtually any arms dealer."
+  },
+  "item_resourceCoralPiece": {
+   "name": "Coral Chunk",
+   "type": "RESOURCE_T1",
+   "storageStack": 250,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "One of the most common souvenirs brought by tourists from Sophie, it is a fairly valuable resource required in the production of some items."
+  },
+  "item_resourceFabricScraps": {
+   "name": "Fabric Scraps",
+   "type": "RESOURCE_T1",
+   "storageStack": 2000,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Various pieces of fabric and leather, mostly remnants of clothing, tents, carpets, curtains and even sails, left long ago in the harsh desert climate. However, some look quite new."
+  },
+  "item_resourceMetalParts": {
+   "name": "Scrap Metal",
+   "type": "RESOURCE_T1",
+   "storageStack": 2000,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Various parts – anything made from metal – gathered into one pile."
+  },
+  "item_resourceScrappedAmmo": {
+   "name": "Scrapped Ammo",
+   "type": "RESOURCE_T1",
+   "storageStack": 2000,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "This ammo will likely blow up in your hands or won't work at all if you try to use it. But the materials from it can still be salvaged and repurposed."
+  },
+  "item_resourceThreads": {
+   "name": "Threads",
+   "type": "RESOURCE_T1",
+   "storageStack": 2000,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "A basic spool of thread used by anyone."
+  },
+  "item_resourceCoralDust": {
+   "name": "Coral Dust",
+   "type": "RESOURCE_T2",
+   "storageStack": 600,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Rare subspecies of local coral, additionally cleaned and ground into powder. Widely used in military and pharmaceutical fields."
+  },
+  "item_resourceFabric": {
+   "name": "Fabric",
+   "type": "RESOURCE_T2",
+   "storageStack": 600,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Usually a common material, but not in this case: over the years, most local fabric items have either crumbled to dust or are beyond salvage."
+  },
+  "item_resourceGunpowder": {
+   "name": "Gunpowder",
+   "type": "RESOURCE_T2",
+   "storageStack": 600,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Standard military gunpowder. Not of the best quality due to cheap components, nevertheless sufficient for mass production. Used for most conventional military ammunition."
+  },
+  "item_resourceLeviathanMeat": {
+   "name": "Leviathan Meat",
+   "type": "RESOURCE_T2",
+   "storageStack": 600,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "The lump of meat of a mysterious creature that lurks beneath the sands. But where's the carcass?"
+  },
+  "item_resourceLeviathanSkin": {
+   "name": "Leviathan Skin",
+   "type": "RESOURCE_T2",
+   "storageStack": 600,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "A piece of skin that, by its texture, is reminiscent of a snake's skin but, by the looks of it, this piece belonged to something way bigger that a snake."
+  },
+  "item_resourceMetalRods": {
+   "name": "Metal Rods",
+   "type": "RESOURCE_T2",
+   "storageStack": 600,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "High-quality metal forged into rods – ready for use and easy to transport."
+  },
+  "item_resourceMixtures": {
+   "name": "Mixtures",
+   "type": "RESOURCE_T1",
+   "storageStack": 1000,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Various mixtures, syrups, tinctures and pills that were widely available for practically anyone on Sophie."
+  },
+  "item_resourceWeaponParts": {
+   "name": "Weapon Parts",
+   "type": "RESOURCE_T2",
+   "storageStack": 600,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Receivers, spare barrels, gas tubes and other replaceable parts of regular military weapons."
+  },
+  "item_resourceHighGradeGunpowder": {
+   "name": "High-Grade Gunpowder",
+   "type": "RESOURCE_T3",
+   "storageStack": 50,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "The new smokeless gunpowder recipe, discovered on Sophie. The Imperial forces combined their regular gunpowder with coral dust, resulting in a powder that lasted longer and produced much less smoke."
+  },
+  "item_resourceOpticLenses": {
+   "name": "Optic Lenses",
+   "type": "RESOURCE_T3",
+   "storageStack": 50,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "These lenses were used everywhere: from rifle and gun sights to eyeglasses and binoculars. Due to their fragile structure, there are not many left on Sophie, so they are considered very valuable."
+  },
+  "item_resourceReinforcedLeatherStrips": {
+   "name": "Reinforced Leather Strips",
+   "type": "RESOURCE_T3",
+   "storageStack": 50,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "Strips of leather sewn with fabric are a fairly durable material used to make uniforms, shoulder pads, and body armor for imperial troops."
+  },
+  "ArtefactCrystal": {
+   "name": "Crystal",
+   "type": "SMALL_VALUABLE",
+   "storageStack": 50,
+   "shortDescription": "Type: Raw Material\nPurpose: Crafting, trading, Tech Tree",
+   "description": "A rare crystal – it must be worth something."
+  },
+  "item_ficus": {
+   "name": "Ficus",
+   "type": "LARGE_VALUABLE",
+   "storageStack": 3,
+   "shortDescription": "Type: Valuables\nPurpose: Trading and Tech Tree\nFeatures: Does not fit on cargo compartment shelves. Evacuation to orbit is possible only while held in-hand. Very delicate and fragile.",
+   "description": "It's a living plant!"
+  },
+  "item_rifleMusket": {
+   "name": "M1866/9 \"Einzel\" Breechloader",
+   "type": "WEAPON",
+   "storageStack": 10,
+   "shortDescription": "Type: Single-Shot Rifle\nCaliber: 9 mm\nMagazine: 1 round\nRange: Medium\nReloading Speed: Low",
+   "description": "Shoot, reload, repeat. A very cheap and affordable breech-loading rifle, chambered for 9 mm cartridges. Another link in the evolution of firearms from muzzle-loading muskets to modern rifles."
+  },
+  "item_rifleMusketClip": {
+   "name": "KF886/9R \"Mehrzel\" Repeater",
+   "type": "WEAPON",
+   "storageStack": 3,
+   "shortDescription": "Type: Semi-Automatic Rifle\nCaliber: 9 mm\nMagazine: 6 rounds\nRange: High\nReloading Speed: High",
+   "description": "A field modification of a 9 mm breechloader by Kaiser's Friends as an attempt to convert a mass-produced single-shot musket into a magazine-fed rifle. Although a fairly successful modification, it was not widely used due to its excessive complexity."
+  },
+  "item_revolverQuickReload": {
+   "name": "EB \"Vita\" Police Revolver",
+   "type": "WEAPON",
+   "storageStack": 5,
+   "shortDescription": "Type: Revolver\nCaliber: 8 mm\nMagazine: 6 rounds\nRange: Short\nReloading Speed: High",
+   "description": "A modified 8 mm revolver manufactured by Eisenblut, used by the Sophie Gendarmerie. Received a six-shot drum compatible with speed loading."
+  },
+  "item_revolverQuickReloadEightShot": {
+   "name": "EB \"Tiszt\" Award Revolver",
+   "type": "WEAPON",
+   "storageStack": 3,
+   "shortDescription": "Type: Revolver\nCaliber: 8 mm\nMagazine: 8 rounds\nRange: Short\nReloading Speed: High",
+   "description": "A special modification of the 8 mm revolver manufactured by Eisenblut, used as decoration for personal service to the state, courage and high professionalism. In addition to artistic decoration, the revolver also received an eight-shot drum compatible with speed loading."
+  },
+  "item_semiAutomaticPistol_decreasedMag": {
+   "name": "Blitz PPS-5 Pistol",
+   "type": "WEAPON",
+   "storageStack": 10,
+   "shortDescription": "Type: Semi-Automatic Pistol\nCaliber: 8 mm\nMagazine: 5 rounds\nRange: Medium\nReloading Speed: High",
+   "description": "The O'Donnel \"Blitz\" 8 mm semi-automatic pistol. Swift and deadly. A preproduction sample with a reduced capacity magazine capable of holding five rounds."
+  },
+  "item_semiAutomaticPistol_increasedMag": {
+   "name": "Blitz 15R Pistol",
+   "type": "WEAPON",
+   "storageStack": 3,
+   "shortDescription": "Type: Semi-Automatic Pistol\nCaliber: 8 mm\nMagazine: 15 rounds\nRange: Medium\nReloading Speed: High",
+   "description": "The O'Donnel \"Blitz\" 8 mm semi-automatic pistol. Swift and deadly. A rare modification with an increased capacity magazine, capable of holding 15 rounds. Even more bullets to miss the target with."
+  },
+  "item_shotgunHandmade_choke": {
+   "name": "Drobulet Shotgun (Vertical Choke)",
+   "type": "WEAPON",
+   "storageStack": 10,
+   "shortDescription": "Type: Shotgun\nCaliber: 12 GA\nMagazine: 1 round\nRange: Very Short\nReloading Speed: Medium\nFeatures: Vertical choke",
+   "description": "A makeshift 12 GA shotgun frequently used by Kaiser's Friends. Additionally equipped with a vertical choke to increase effectiveness against tall and thin targets."
+  },
+  "item_shotgunTriplet": {
+   "name": "Triplet Shotgun",
+   "type": "WEAPON",
+   "storageStack": 3,
+   "shortDescription": "Type: Shotgun\nCaliber: 12 GA\nMagazine: 3 rounds\nRange: Very Short\nReloading Speed: Medium\nFeatures: Volley fire",
+   "description": "O'Donnell's exclusive 12-gauge shotgun, nicknamed the \"Triplet\" because it fires in bursts from all three barrels at once. Blows away everything in its path (literally!).\nUnfortunately, the design, modified for volley fire, is not able to withstand the power of alternative cartridges, so this model is only compatible with conventional 12-gauge ammunition."
+  },
+  "item_sniperRifleDoubleBarrel": {
+   "name": "1887/2 \"The Twin\" Double-Barreled Rifle",
+   "type": "WEAPON",
+   "storageStack": 2,
+   "shortDescription": "Type: Heavy Rifle\nCaliber: 11 mm\nMagazine: 2 rounds\nRange: Very High\nReloading Speed: Low\nFeatures: Double-barreled",
+   "description": "Bartka's \"The Twin\" 11 mm double-barreled sniper rifle. Equipped with a telescopic sight. It's always nice to have a second chance. Even if it's rarely needed, given the power of each shot."
+  },
+  "Old_JacketT2": {
+   "name": "SGOW SW.52 Body Armor (decommissioned)",
+   "type": "ARMOR",
+   "storageStack": 5,
+   "shortDescription": "Type: Armor\nProtection: Physical, level 2\nFeatures: Regenerates over time",
+   "description": "A well-worn breastplate, quilted jacket, and stylish belt – it immediately becomes clear that the wearer is not only ready for battle, but has already been through many."
+  },
+  "Old_JacketT3": {
+   "name": "SGOW SW.73 Light Armor",
+   "type": "ARMOR",
+   "storageStack": 2,
+   "shortDescription": "Type: Armor\nProtection: Physical, level 3\nFeatures: Regenerates over time",
+   "description": "The standard armor of combat sailors and field officers of the Kaiser's fleet. The breastplate can reflect even the sun's rays. In it, you will be the most stylish Galician <s>marauder</s> scientist of all! And definitely the most resilient."
+  },
+  "item_antiReactorGun": {
+   "name": "The Great Silence",
+   "type": "SMALL_WEAPON",
+   "storageStack": 2,
+   "shortDescription": "Type: Experimental Equipment\nPurpose: Anti-reactor rifle\nTrigger: Hold to charge\nAction: Emergency shutdown of reactors, motor-reactors, and any other kind of aurogen-based power plants",
+   "description": "A special tool designed to neutralize aurogen-based energy sources. Developed by Neue Zukunft as some kind of \"fire extinguisher\" capable of initiating an emergency shutdown of aurogen reactors that have gotten out of control. Thanks to the efforts of Kaiser's Friends, it was transformed into a futuristic anti-reactor rifle."
+  },
+  "item_boostedEnergyBar": {
+   "name": "NZ Mk1 Modified Energy Rod",
+   "type": "ENERGY",
+   "storageStack": 6,
+   "shortDescription": "Type: Fuel\nBase: Aurogen\nPurpose: Increases the reactor's stored energy level\nFeatures: Short-term increase in trampler speed (low)",
+   "description": "A main energy source. A standardized capsule with aurogen that fits most reactors and motor-reactors.\nMakes your trampler go really fast for a short time thanks to the modernization of the valve system, which gives the motor-reactor a short burst of extra energy right after the rod is activated."
+  },
+  "item_wokBomb": {
+   "name": "Wok Bomb",
+   "type": "RAID_EXPLOSIVE",
+   "storageStack": 2,
+   "shortDescription": "Type: Explosives\nFuse: Clockwork\nDamage: Absolute",
+   "description": "A sea mine cooked up according to a secret Molfar recipe, with the addition of local coral dust, a pinch of aurogen, and a countdown clock. Served inactivated. Once activated, an explosion is inevitable. Extremely powerful!"
+  },
+  "item_healthEmitter": {
+   "name": "Podorozhnyk Bio-Emitter",
+   "type": "UTILITY_CONSUMABLE",
+   "storageStack": 2,
+   "shortDescription": "Type: Experimental Equipment\nPurpose: Defensive\nAction: Regenerates health of all living beings within range\nFeatures: One-time use",
+   "description": "A portable medical station. When activated, generates a healing field capable of mending wounds and restoring health. A prototype. Short-term action. Will not protect against fatal injuries."
+  },
+  "item_orbitalStrikeGun": {
+   "name": "Orbital Strike Pointer",
+   "type": "SMALL_WEAPON",
+   "storageStack": 2,
+   "shortDescription": "Type: Experimental Equipment\nPurpose: Offensive\nAction: Calls for an artillery strike from orbit in the specified area\nFeatures: One-time use",
+   "description": "The portable sighting complex \"Zeigefinger\" of the orbital surveillance system \"Bärenjäger\" (aka \"Berehynia\"), developed by Neue Zukunft in cooperation with SGOW to help pioneers explore new worlds. Rumor has it that the system is still present in the orbit of Sophie."
+  },
+  "item_projectileAmplifier": {
+   "name": "Pestkop Lorenz Amplifier",
+   "type": "ATTACK_CONSUMABLE",
+   "storageStack": 2,
+   "shortDescription": "Type: Experimental Equipment\nPurpose: Offensive\nAction: Increases the damage of bullets and shells fired from the inside\nFeatures: One-time use",
+   "description": "A portable amplifier station. When activated, it generates an electromagnetic field. Metal objects that have started moving inside the field receive an additional charge, which, for example, significantly increases the damage from bullets and shells. Initially developed to protect against harmful radiation, in practice, it has also proven useful in a somewhat opposite way."
+  },
+  "item_projectileSphereShield": {
+   "name": "Domovyk Protective Dome",
+   "type": "ATTACK_CONSUMABLE",
+   "storageStack": 2,
+   "shortDescription": "Type: Experimental Equipment\nPurpose: Defensive\nAction: Stops bullets and shells fired from outside\nFeatures: One-time use",
+   "description": "A portable protection station. When activated, generates a magnetic field designed to slow or even stop any physical objects moving into it at high velocity. Won't stop a human or a trampler, but works well against harsh environmental conditions such as bullets and projectiles. Included in the standard set of pioneer equipment."
+  },
+  "item_projectileDeflectShield": {
+   "name": "Von Liebig Reflector",
+   "type": "ATTACK_CONSUMABLE",
+   "storageStack": 2,
+   "shortDescription": "Type: Experimental Equipment\nPurpose: Defensive\nAction: Reflects bullets and shells fired from outside\nFeatures: One-time use",
+   "description": "Deflects projectiles in the direction it was pointed when activated. The result of experiments involving aurogen in the mirror-manufacturing process."
+  },
+  "item_smokelessEnergyBar": {
+   "name": "NZ Mk2-RF Smokeless Energy Rod",
+   "type": "ENERGY",
+   "storageStack": 6,
+   "shortDescription": "Type: Fuel\nBase: Aurogen\nPurpose: Increases the reactor's stored energy level\nFeatures: Hides smoke from the trampler's motor-reactor (temporarily)",
+   "description": "A main energy source. A standardized capsule with aurogen that fits most reactors and motor-reactors.\nA covert ops version that can cause the motor-reactor to stop emitting visible smoke for quite a long period of time."
+  },
+  "item_revolverSmall_dusters": {
+   "name": "EB \"Bantam\" Revolver",
+   "type": "WEAPON",
+   "storageStack": 10,
+   "shortDescription": "Type: Revolver\nCaliber: 8 mm\nMagazine: 6 rounds\nRange: Short\nReloading Speed: Low\nFeatures: Increased melee damage",
+   "description": "A six-shot 8 mm revolver made by Eisenblut, improved by Kaiser's Friends for very close combat encounters."
+  },
+  "item_sniperRifle_ironSights": {
+   "name": "1874e Petros Rifle",
+   "type": "WEAPON",
+   "storageStack": 5,
+   "shortDescription": "Type: Heavy Rifle\nCaliber: 11 mm\nMagazine: 1 round\nRange: Very High\nReloading Speed: Low",
+   "description": "The Bartka \"Petros\" 11 mm bolt-action rifle. Simple, reliable, and very accurate. Every shot counts that much more when you only have one shot available."
+  },
+  "item_grenadeContact": {
+   "name": "HG-6 Contact Grenade",
+   "type": "ATTACK_CONSUMABLE",
+   "storageStack": 12,
+   "shortDescription": "Type: Grenade\nFuse: Contact\nDamage: High",
+   "description": "A single-use hand grenade – or a reusable mace. Fragile. Handle with care."
+  },
+  "game_packedTurretT1Container": {
+   "name": "Rusty 80 mm Naval Cannon Kit",
+   "type": "WEAPON",
+   "storageStack": 10,
+   "shortDescription": "Type: Artillery\nCaliber: 80 mm\nRange: High\n\nState: Rusty",
+   "description": "A naval cannon stripped from Sophie's military fleet tramplers by scavengers. Covers great distances but is quite hard to operate due to its slow rate of fire.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nDue to long-term storage in adverse conditions, it is slightly rusted, but can still be used for its intended purpose.\n\nUtilizes 80 mm shells."
+  },
+  "game_packedTurretT2Container": {
+   "name": "Worn 80 mm Naval Cannon Kit",
+   "type": "WEAPON",
+   "storageStack": 5,
+   "shortDescription": "Type: Artillery\nCaliber: 80 mm\nRange: High\n\nState: Worn",
+   "description": "A naval cannon stripped from Sophie's military fleet tramplers by scavengers. Covers great distances but is quite hard to operate due to its slow rate of fire.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nHas signs of active use.\n\nUtilizes 80 mm shells."
+  },
+  "game_packedTurretT3Container": {
+   "name": "Pristine 80 mm Naval Cannon Kit",
+   "type": "WEAPON",
+   "storageStack": 3,
+   "shortDescription": "Type: Artillery\nCaliber: 80 mm\nRange: High\n\nState: Pristine",
+   "description": "A naval cannon stripped from Sophie's military fleet tramplers by scavengers. Covers great distances but is quite hard to operate due to its slow rate of fire.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nIn perfect condition, as if fresh from the factory.\n\nUtilizes 80 mm shells."
+  },
+  "game_packedAutoTurretT1Container": {
+   "name": "Rusty 40 mm Autocannon Kit",
+   "type": "WEAPON",
+   "storageStack": 10,
+   "shortDescription": "Type: Artillery\nCaliber: 40 mm\nRange: Medium\n\nState: Rusty\n\nFeatures: May jam when overheated",
+   "description": "Some ingenious engineers at the station decided that this twin-barreled anti-aircraft cannon would work perfectly fine against ground targets as well. Because of the old barrel design, the cannon may overheat and jam if it shoots consecutively for too long.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nDue to long-term storage in adverse conditions, it is slightly rusted, but can still be used for its intended purpose.\n\nUtilizes 40 mm shells."
+  },
+  "game_packedAutoTurretT2Container": {
+   "name": "Worn 40 mm Autocannon Kit",
+   "type": "WEAPON",
+   "storageStack": 5,
+   "shortDescription": "Type: Artillery\nCaliber: 40 mm\nRange: Medium\n\nState: Worn\n\nFeatures: May jam when overheated",
+   "description": "Some ingenious engineers at the station decided that this twin-barreled anti-aircraft cannon would work perfectly fine against ground targets as well. Because of the old barrel design, the cannon may overheat and jam if it shoots consecutively for too long.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nHas signs of active use.\n\nUtilizes 40 mm shells."
+  },
+  "game_packedAutoTurretT3Container": {
+   "name": "Pristine 40 mm Autocannon Kit",
+   "type": "WEAPON",
+   "storageStack": 3,
+   "shortDescription": "Type: Artillery\nCaliber: 40 mm\nRange: Medium\n\nState: Pristine\n\nFeatures: May jam when overheated",
+   "description": "Some ingenious engineers at the station decided that this twin-barreled anti-aircraft cannon would work perfectly fine against ground targets as well. Because of the old barrel design, the cannon may overheat and jam if it shoots consecutively for too long.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nIn perfect condition, as if fresh from the factory.\n\nUtilizes 40 mm shells."
+  },
+  "game_packedShotgunTurretT1Container": {
+   "name": "Rusty 70 mm Shotgun Cannon Kit",
+   "type": "WEAPON",
+   "storageStack": 10,
+   "shortDescription": "Type: Artillery\nCaliber: 70 mm\nRange: Short\n\nState: Rusty",
+   "description": "A cannon designed for buckshot shells that disperse many small projectiles when fired. The armor plate mounted on the front of the turret will protect the cannon operator from most gunfire. It is highly lethal against infantry at close range. The projectiles are solid enough to deal some damage to structures as well.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nDue to long-term storage in adverse conditions, it is slightly rusted, but can still be used for its intended purpose.\n\nUtilizes 70 mm shells."
+  },
+  "game_packedShotgunTurretT2Container": {
+   "name": "Worn 70 mm Shotgun Cannon Kit",
+   "type": "WEAPON",
+   "storageStack": 5,
+   "shortDescription": "Type: Artillery\nCaliber: 70 mm\nRange: Short\n\nState: Worn",
+   "description": "A cannon designed for buckshot shells that disperse many small projectiles when fired. The armor plate mounted on the front of the turret will protect the cannon operator from most gunfire. It is highly lethal against infantry at close range. The projectiles are solid enough to deal some damage to structures as well.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nHas signs of active use.\n\nUtilizes 70 mm shells."
+  },
+  "game_packedShotgunTurretT3Container": {
+   "name": "Pristine 70 mm Shotgun Cannon Kit",
+   "type": "WEAPON",
+   "storageStack": 3,
+   "shortDescription": "Type: Artillery\nCaliber: 70 mm\nRange: Short\n\nState: Pristine",
+   "description": "A cannon designed for buckshot shells that disperse many small projectiles when fired. The armor plate mounted on the front of the turret will protect the cannon operator from most gunfire. It is highly lethal against infantry at close range. The projectiles are solid enough to deal some damage to structures as well.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nIn perfect condition, as if fresh from the factory.\n\nUtilizes 70 mm shells."
+  },
+  "game_packedTurretT4_DoubleBarrelContainer": {
+   "name": "Experimental 80mm Cannon Kit",
+   "type": "WEAPON",
+   "storageStack": 1,
+   "description": "##Placeholder##"
+  },
+  "game_packedTurretT4_RailGunContainer": {
+   "name": "Experimental 80 mm Railgun Kit",
+   "type": "WEAPON",
+   "storageStack": 1,
+   "shortDescription": "Type: Artillery\nCaliber: 80 mm\nRange: Very High\n\nState: Perfect\n\nFeatures: The extremely high initial velocity of the shells allows for direct fire at any distance.",
+   "description": "A naval cannon, retrofitted in the Neue Zukunft laboratories with an electromagnetic accelerator. It consumes a huge amount of energy, but allows you to forget about ballistics – even standard 80 mm shells receive such a high initial velocity that the cannon literally shoots \"on target\" at any distance.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nIn perfect condition, as if fresh from the laboratory.\n\nUtilizes 80 mm shells."
+  },
+  "game_packedShotgunTurretT4DoubleBarrel_Container": {
+   "name": "Experimental 2x70 mm Twin Shotgun Cannon Kit",
+   "type": "WEAPON",
+   "storageStack": 1,
+   "shortDescription": "Type: Artillery\nCaliber: 70 mm\nRange: Short\n\nState: Perfect\n\nFeatures: Double-barreled",
+   "description": "One gun is already good, but two is always better. An experimental twin 70 mm shotgun cannon, created by SGOW as an attempt to increase firepower and salvo weight without significantly increasing the dimensions of the turret. Named \"Eight\" internally for its specific appearance. Manufactured in a limited batch for field testing.\nA complete set of spare parts and tools for field assembly and disassembly.\n\nIn perfect condition, as if fresh from the factory.\n\nUtilizes 70 mm shells."
+  },
+  "game_packedAutoTurretT4Accelerating_Container": {
+   "name": "Experimental 40 mm Autocannon Kit",
+   "type": "WEAPON",
+   "storageStack": 1,
+   "shortDescription": "Type: Artillery\nCaliber: 40 mm\nRange: Medium\n\nState: Perfect\n\nFeatures: Heating increases the rate of fire. Overheating can cause it to jam.",
+   "description": "A modified trigger mechanism, experimentation with materials and a little barrel cooling system wizardry, and a regular twin-barreled anti-aircraft gun gained the ability to increase its combat rate of fire from its own heating during firing. Be careful: watch the temperature!\nA complete set of spare parts and tools for field assembly and disassembly.\n\nIn perfect condition, as if fresh from the laboratory.\n\nUtilizes 40 mm shells."
+  },
+  "game_keyIslandDoorGreen": {
+   "name": "Green Key",
+   "type": "KEY",
+   "storageStack": 10,
+   "shortDescription": "Type: Key\nSuitable for: Green doors\nFeatures: One-time use\n\nThe barely distinguishable text on the tag states the following: \"Chi_f Dis_r_ct Ac_o_nt_nt's Office, K__s__pl__ isla_d\".",
+   "description": "Opens something marked with green, but what exactly?\nThe barely distinguishable text on the tag states the following: \"Chi_f Dis_r_ct Ac_o_nt_nt's Office, K__s__pl__ isla_d\"."
+  },
+  "game_keyIslandDoorBlue": {
+   "name": "Blue Key",
+   "type": "KEY",
+   "storageStack": 10,
+   "shortDescription": "Type: Key\nSuitable for: Blue doors\nFeatures: One-time use\n\nThe barely distinguishable text on the tag states the following: \"Franz's S_o_age _ut, Me_e__s__g_ fi__in_ vi_l__e\"",
+   "description": "Opens something marked with blue, but what exactly?\nThe barely distinguishable text on the tag states the following: \"Franz's S_o_age _ut, Me_e__s__g_ fi__in_ vi_l__e\"."
+  },
+  "game_keyIslandDoorRed": {
+   "name": "Red Key",
+   "type": "KEY",
+   "storageStack": 10,
+   "shortDescription": "Type: Key\nSuitable for: Red doors\nFeatures: One-time use\n\nThe barely distinguishable text on the tag states the following: \"C__ef I__er_al M__it_ry A_chi__ct's Offi_e, S___n isl__d\".",
+   "description": "Opens something marked with red, but what exactly?\nThe barely distinguishable text on the tag states the following: \"C__ef I__er_al M__it_ry A_chi__ct's Offi_e, S___n isl__d\"."
+  },
+  "game_keyIslandDoorWhite": {
+   "name": "White Key",
+   "type": "KEY",
+   "storageStack": 10,
+   "shortDescription": "Type: Key\nSuitable for: White doors\nFeatures: One-time use\n\nThe barely distinguishable text on the tag states the following: \"F__t I__ri_ Dis_ri_t Of__e_'s Wor__h_p\".",
+   "description": "Opens something marked with white, but what exactly?\nThe barely distinguishable text on the tag states the following: \"F__t I__ri_ Dis_ri_t Of__e_'s Wor___o_p\"."
+  },
+  "game_keyIslandDoorBlack": {
+   "name": "Black Key",
+   "type": "KEY",
+   "storageStack": 10,
+   "shortDescription": "Type: Key\nSuitable for: Black doors\nFeatures: One-time use\n\nThe tag text is decorated with military emblems and states: \"Kaiser Fleet's Flagship, The Great _________, Admiral's Quarters\".",
+   "description": "Opens something marked with black. Looks important.\nThe tag text is decorated with military emblems and states: \"Kaiser Fleet's Flagship, The Great _________, Admiral's Quarters\"."
+  },
+  "item_rocketLauncher": {
+   "name": "RW1 Rocket Launcher",
+   "type": "WEAPON",
+   "storageStack": 2,
+   "shortDescription": "Type: Rocket Launcher\nAmmo: Rockets\nMagazine: 1\nRange: Medium\nReloading Speed: Low",
+   "description": "The Raketenwerfer 1 is one of the secret prototypes built by the Kaiser's SGOW engineers on Sophie. Unfortunately, it never reached Earth -– the entire batch was \"lost\" during the mass evacuation."
+  },
+  "item_rocketLauncherAmmoArmorPiercing": {
+   "name": "Armor-Piercing Rocket",
+   "type": "AMMO",
+   "storageStack": 10,
+   "shortDescription": "Type: Ammo\nCaliber: Rocket\nSuitable for: Rocket launchers\nFeatures: Increased damage against tramplers",
+   "description": "An unofficial rocket for the RW1 rocket launcher, handmade by someone very resourceful. Packs a punch, but is ineffective against infantry."
+  },
+  "item_rocketLauncherAmmoHighExplosion": {
+   "name": "High-Explosive Rocket",
+   "type": "AMMO",
+   "storageStack": 10,
+   "shortDescription": "Type: Ammo\nCaliber: Rocket\nSuitable for: Rocket Launchers\nFeatures: Increased damage against infantry",
+   "description": "An unofficial rocket for the RW1 rocket launcher, handmade by someone very resourceful. Not effective against armor, but capable of inflicting significant damage to infantry in a fairly large radius."
+  },
+  "item_sniperRifle_ironSights_silencer": {
+   "name": "1874e/sd Petros Rifle (Silenced)",
+   "type": "WEAPON",
+   "storageStack": 5,
+   "shortDescription": "Type: Heavy Rifle\nCaliber: 11 mm\nMagazine: 1 round\nRange: Very High\nReloading Speed: Low\nFeatures: Silencer",
+   "description": "The Bartka \"Petros\" 11 mm bolt-action rifle. Simple, reliable, and very accurate. Equipped with a silencer. A handy tool to surprise your opponent with."
+  },
+  "item_sniperRifle_silencer": {
+   "name": "1874s/sd Petros Sniper Rifle (Silenced)",
+   "type": "WEAPON",
+   "storageStack": 2,
+   "shortDescription": "Type: Heavy Rifle\nCaliber: 11 mm\nMagazine: 1 round\nRange: Very High\nReloading Speed: Low\nFeatures: Telescopic sight and silencer",
+   "description": "The Bartka \"Petros\" 11 mm sniper rifle. Equipped with a telescopic sight and a silencer. A handy tool to surprise your opponent with."
+  },
+  "item_rifleAmmo_highVelocity": {
+   "name": "9x42 mm HV Ammo",
+   "type": "AMMO",
+   "storageStack": 800,
+   "shortDescription": "Type: Ammo\nCaliber: 9 mm\nSuitable for: Rifles\nFeatures: Increased velocity",
+   "description": "Special high-velocity ammo for basic infantry rifles. Increased powder charge makes bullets fly faster compared to standard ammunition. Manufactured by SGOW."
+  },
+  "item_pistolAmmo_highVelocity": {
+   "name": "8x21 mm HV Ammo",
+   "type": "AMMO",
+   "storageStack": 1500,
+   "shortDescription": "Type: Ammo\nCaliber: 8 mm\nSuitable for: Pistols and revolvers\nFeatures: Increased velocity",
+   "description": "Special high-velocity ammo used by most small firearms. Its increased powder charge makes bullets fly faster compared to standard ammunition. Manufactured by SGOW."
+  },
+  "item_shotgunAmmo_slug": {
+   "name": "12 GA Shotgun Slug",
+   "type": "AMMO",
+   "storageStack": 800,
+   "shortDescription": "Type: Ammo\nCaliber: 12 GA\nSuitable for: Shotguns\nFeatures: Single slug",
+   "description": "Experimental ammunition that uses a single solid bullet instead of buckshot, which significantly increases lethality. Designed for hunting very large animals. Manufactured by SGOW."
+  },
+  "item_shotgunAmmo_explosive": {
+   "name": "12 GA Buckshot Ammo (HE)",
+   "type": "AMMO",
+   "storageStack": 600,
+   "shortDescription": "Type: Ammo\nCaliber: 12 GA\nSuitable for: Shotguns\nFeatures: Explodes on impact",
+   "description": "Explosive buckshot ammo. Buckshot pellets are filled with an explosive mixture. Extraordinary efforts led to an impressive result. Manufactured by Kaiser's Friends."
+  },
+  "item_sniperRifleAmmo_highPenetration": {
+   "name": "11x54 mm AP Ammo",
+   "type": "AMMO",
+   "storageStack": 100,
+   "shortDescription": "Type: Ammo\nCaliber: 11 mm\nSuitable for: Heavy rifles\nFeatures: Armor-piercing",
+   "description": "Special armor-piercing ammo with a hardened penetrating core. Used with long-range rifles. Manufactured by SGOW."
+  },
+  "item_turretAmmo_highVelocity": {
+   "name": "High Velocity 80 mm Shell",
+   "type": "AMMO",
+   "storageStack": 100,
+   "shortDescription": "Type: Shells\nCaliber: 80 mm\nSuitable for: Naval cannons\nFeatures: Increased velocity",
+   "description": "A modification of standard artillery shells, compatible with naval cannons. Increased initial projectile velocity, made possible by a revised powder charge formula."
+  },
+  "item_smallCannonAmmo_longRange": {
+   "name": "Long-Range 40 mm Shell",
+   "type": "AMMO",
+   "storageStack": 300,
+   "shortDescription": "Type: Shells\nCaliber: 40 mm\nSuitable for: Autocannons\nFeatures: Increased range",
+   "description": "A smaller-caliber cannon shell utilized by autocannons. Contains increased powder charge to increase range."
+  },
+  "item_shotgunTurretAmmo_slug": {
+   "name": "70 mm Shotgun Cannon Slug",
+   "type": "AMMO",
+   "storageStack": 100,
+   "shortDescription": "Type: Shells\nCaliber: 70 mm\nSuitable for: Shotgun cannons\nFeatures: Single slug",
+   "description": "Armor-piercing ammunition with a solid shell, designed for use with 70 mm shotgun cannons. It can't compete with 80 mm long-barreled artillery shells, but without those – beggars can't be choosers."
+  },
+  "item_smokeGrenade": {
+   "name": "RG79s Smoke Grenade",
+   "type": "ATTACK_CONSUMABLE",
+   "storageStack": 20,
+   "shortDescription": "Type: Grenade\nFuse: Contact\nFeatures: Lots of smoke",
+   "description": "A disposable source of black smoke. Whether it will be a decoy, signal, or disguise is up to you. Handle with care."
+  },
+  "game_keyIslandDoorFort": {
+   "name": "Fort Storage Room Key",
+   "type": "KEY",
+   "storageStack": 10,
+   "shortDescription": "Type: Key\nSuitable for: Storage room doors\nFeatures: One-time use",
+   "description": "All district officers had this master key. Can open storage rooms in almost any fort."
+  },
+  "item_rifleRepeaterAperture": {
+   "name": "M82 \"Aperture\" Rifle",
+   "type": "WEAPON",
+   "storageStack": 3,
+   "shortDescription": "Type: Semi-Automatic Rifle\nCaliber: 9 mm\nMagazine: 6 rounds\nRange: High\nReloading speed: High\nFeatures: Aperture sight",
+   "description": "The SGOW M82 9 mm revolver rifle with a modified aperture sight. Highly versatile like a Swiss Army knife. Quite slow when it comes to reloading. Mounted with the special sights that allow the shooter to cover longer distances with increased accuracy."
+  },
+  "item_smallCannonAmmo_lowRecoil": {
+   "name": "40 mm Low-Recoil Shell",
+   "type": "AMMO",
+   "storageStack": 200,
+   "shortDescription": "Type: Shells\nCaliber: 40 mm\nSuitable for: Autocannons\nFeatures: Reduced recoil",
+   "description": "A 40 mm shell with a slightly altered powder formula, providing reduced recoil at the cost of a lower initial projectile velocity. Even though the projectile is slower, it still remains deadly in close- and medium-range combat encounters. Manufactured by SGOW engineers to extend the service life of older versions of the fleet's autocannons, which had significantly less efficient recoil mechanisms compared to their newer models."
+  },
+  "item_turretAmmo_EMP": {
+   "name": "80 mm EMP Shell",
+   "type": "AMMO",
+   "storageStack": 10,
+   "shortDescription": "Type: Shells\nCaliber: 80 mm\nSuitable for: Naval cannons\nFeatures: Creates an electromagnetic wave capable of shutting down reactors",
+   "description": "One of the Neue Zukunft prototypes. The warhead of a standard 80 mm artillery shell is reinforced with stabilized aurogen crystals. Deals less damage compared to the base shell, but is capable of disabling all aurogen-based machinery in the area of impact."
+  },
+  "item_turretAmmo_delayedDetonation": {
+   "name": "80 mm Proximity Fuse Shell",
+   "type": "AMMO",
+   "storageStack": 60,
+   "shortDescription": "Type: Shells\nCaliber: 80 mm\nSuitable for: Naval cannons\nFeatures: Proximity detonation and easier aiming",
+   "description": "A rather unique invention consisting of a conventional 80 mm cannon shell combined with a proximity fuse. When fired, the shell explodes at a distance sufficient to damage the target, which greatly simplifies aiming – no direct hit required! Invented by some unknown engineer who definitely didn't blow himself up in the process of creating it."
+  },
+  "item_shotgunTurretAmmo_smoke": {
+   "name": "70 mm Smoke Shell",
+   "type": "AMMO",
+   "storageStack": 60,
+   "shortDescription": "Type: Shells\nCaliber: 70 mm\nSuitable for: Shotgun cannons\nFeatures: Creates smoke cover",
+   "description": "A shotgun turret shell casing filled with a special mixture that, when detonated, creates a huge cloud of thick smoke. Not intended to cause damage, but can become a key tactical tool that can change the outcome of a battle. A prototype from Neue Zukunft."
+  }
+ }
+}

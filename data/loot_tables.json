@@ -1,0 +1,7954 @@
+{
+ "Storm": {
+  "navalMine": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1_mineDrop",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "med_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "med_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 3,
+    "countMax": 8
+   }
+  ],
+  "med_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "med_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "med_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "med_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 4,
+    "countMax": 5
+   }
+  ],
+  "med_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "med_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "med_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "resource_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "resource_container_lowEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "resource_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "resource_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 4,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "resource_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "resource_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 4,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 2
+   }
+  ],
+  "resource_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 20,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 25,
+    "countMax": 30
+   }
+  ],
+  "resource_container_midEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 20,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "resource_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 20,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "resource_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 20,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 2
+   }
+  ],
+  "resource_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 20,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "resource_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 20,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 4,
+    "countMax": 6
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 2
+   }
+  ],
+  "resource_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 120,
+    "countMax": 160
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "resource_container_highEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 120,
+    "countMax": 160
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "resource_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 120,
+    "countMax": 160
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "resource_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 120,
+    "countMax": 160
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 2
+   }
+  ],
+  "resource_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 120,
+    "countMax": 160
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "resource_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 60,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 5,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 7,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "food_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "food_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "food_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "food_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "food_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "food_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "food_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "food_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "food_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "food_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "food_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 4,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 40,
+    "countMax": 45
+   }
+  ],
+  "food_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 4,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "food_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 4,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "food_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 5,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "food_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 5,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "valuables_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "valuables_container_lowEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "valuables_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 4,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "valuables_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 3,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "valuables_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 3,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 8,
+    "countMax": 12
+   }
+  ],
+  "valuables_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 3,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "valuables_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 50,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 9,
+    "countMax": 11
+   }
+  ],
+  "valuables_container_midEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 7,
+    "countMax": 8
+   }
+  ],
+  "valuables_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 50,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 7,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "valuables_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 7,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "valuables_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 50,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 7,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "valuables_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 7,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "valuables_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 350,
+    "countMax": 400
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 65,
+    "countMax": 70
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 14,
+    "countMax": 16
+   }
+  ],
+  "valuables_container_highEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 350,
+    "countMax": 400
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 14,
+    "countMax": 16
+   }
+  ],
+  "valuables_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 350,
+    "countMax": 400
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 65,
+    "countMax": 70
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 14,
+    "countMax": 16
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "valuables_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 350,
+    "countMax": 400
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 14,
+    "countMax": 16
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "valuables_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 350,
+    "countMax": 400
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 14,
+    "countMax": 16
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 8,
+    "countMax": 8
+   }
+  ],
+  "valuables_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 350,
+    "countMax": 400
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 14,
+    "countMax": 16
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 8,
+    "countMax": 8
+   }
+  ],
+  "valuables_container_highEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 350,
+    "countMax": 400
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 65,
+    "countMax": 70
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 14,
+    "countMax": 16
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 8,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "game_keyIslandDoorGreen",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "valuables_container_highEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 350,
+    "countMax": 400
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 115,
+    "countMax": 125
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 14,
+    "countMax": 16
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 8,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "ArtefactCrystal",
+    "countMin": 10,
+    "countMax": 14
+   }
+  ],
+  "weapons_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_rifleMusket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "weapons_container_lowEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_revolverSmall",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "weapons_container_lowEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_decreasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "weapons_container_lowEffort_T1_set4": [
+   {
+    "itemBlueprint": "item_shotgunHandmade",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "weapons_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_rifleMusket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 4,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_revolverSmall",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 4,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_lowEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_decreasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 4,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_lowEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_shotgunHandmade",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 4,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "weapons_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "weapons_container_lowEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 12
+   }
+  ],
+  "weapons_container_lowEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 12
+   }
+  ],
+  "weapons_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_rifleMusket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "weapons_container_midEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_revolverSmall",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "weapons_container_midEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_decreasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 45,
+    "countMax": 55
+   }
+  ],
+  "weapons_container_midEffort_T1_set4": [
+   {
+    "itemBlueprint": "item_shotgunHandmade",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "weapons_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "weapons_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "weapons_container_midEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "weapons_container_midEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "weapons_container_midEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_sniperRifle_ironSights",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo",
+    "countMin": 4,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "weapons_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_highVelocity",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 4,
+    "countMax": 6
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 4,
+    "countMax": 6
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_midEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 4,
+    "countMax": 6
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_midEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo_slug",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 4,
+    "countMax": 6
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_midEffort_T3_set5": [
+   {
+    "itemBlueprint": "item_sniperRifle_ironSights",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo_highPenetration",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 4,
+    "countMax": 6
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_highVelocity",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   }
+  ],
+  "weapons_container_highEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   }
+  ],
+  "weapons_container_highEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   }
+  ],
+  "weapons_container_highEffort_T1_set4": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo_slug",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   }
+  ],
+  "weapons_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_Armor",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo_explosive",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_highVelocity",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_rifleMusketClip",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "weapons_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_increasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "weapons_container_highEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_rifleRepeaterAperture",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "weapons_container_highEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "weapons_container_highEffort_T3_set5": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo_explosive",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T3_set6": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_Armor",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T3_set7": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "weapons_container_highEffort_T3_set8": [
+   {
+    "itemBlueprint": "item_sniperRifle_ironSights",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo_highPenetration",
+    "countMin": 5,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "shells_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "shells_container_lowEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "shells_container_lowEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "shells_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_lowEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_lowEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_lowEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_lowEffort_T2_set6": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_lowEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_EMP",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_lowEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 5,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 4,
+    "countMax": 8
+   }
+  ],
+  "shells_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "shells_container_midEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "shells_container_midEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "shells_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "shells_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "shells_container_midEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 7,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "shells_container_midEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 7,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "shells_container_midEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "shells_container_midEffort_T2_set6": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 7,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   }
+  ],
+  "shells_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "shells_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "shells_container_midEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_EMP",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 40,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "shells_container_midEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 10,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 9,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "shells_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   }
+  ],
+  "shells_container_highEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   }
+  ],
+  "shells_container_highEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 65,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   }
+  ],
+  "shells_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 65,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "shells_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "shells_container_highEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 10,
+    "countMax": 13
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "shells_container_highEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 10,
+    "countMax": 13
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "shells_container_highEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "shells_container_highEffort_T2_set6": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 10,
+    "countMax": 13
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "shells_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 65,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "shells_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "shells_container_highEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_EMP",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 65,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "shells_container_highEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 40,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 40,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 7,
+    "countMax": 7
+   }
+  ],
+  "mobLoot_ghoulMelee_set1": [
+   {
+    "itemBlueprint": "game_coinCrownPile_10",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMelee_set2": [
+   {
+    "itemBlueprint": "game_ValuablePiles01_mobDrop",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMelee_set3": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1_mobDrop",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMelee_set4": [
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMelee_set5": [
+   {
+    "itemBlueprint": "item_weirdCoral",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMeleeShovel_set1": [
+   {
+    "itemBlueprint": "game_treasureShovel",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set1": [
+   {
+    "itemBlueprint": "item_pistolAmmoMobDrop",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set3": [
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set4": [
+   {
+    "itemBlueprint": "item_revolverQuickReloadEightShot",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set5": [
+   {
+    "itemBlueprint": "game_keyLockedBox",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set6": [
+   {
+    "itemBlueprint": "item_weirdCoral",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "aurogenCrystal_set": [
+   {
+    "itemBlueprint": "item_crystalHandles",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "buriedTreasure_T1_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 120,
+    "countMax": 160
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 30,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 10,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 500
+   }
+  ],
+  "buriedTreasure_T1_set2": [
+   {
+    "itemBlueprint": "item_medkit",
+    "countMin": 7,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 500
+   }
+  ],
+  "buriedTreasure_T1_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 130,
+    "countMax": 150
+   }
+  ],
+  "buriedTreasure_T1_set4": [
+   {
+    "itemBlueprint": "Old_JacketT2",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_rocketLauncherAmmoArmorPiercing",
+    "countMin": 1,
+    "countMax": 4
+   }
+  ],
+  "buriedTreasure_T1_set5": [
+   {
+    "itemBlueprint": "Old_JacketT2",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifle_ironSights",
+    "countMin": 1,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 400
+   }
+  ],
+  "buriedTreasure_T1_set6": [
+   {
+    "itemBlueprint": "Old_JacketT2",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleMusketClip",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_highVelocity",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 400,
+    "countMax": 500
+   }
+  ],
+  "buriedTreasure_T2_set1": [
+   {
+    "itemBlueprint": "Old_JacketT3",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunTriplet",
+    "countMin": 1,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 2,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 500,
+    "countMax": 700
+   }
+  ],
+  "buriedTreasure_T2_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 200,
+    "countMax": 300
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t3",
+    "countMin": 1,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_rifleRepeaterAperture",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_Armor",
+    "countMin": 30,
+    "countMax": 50
+   }
+  ],
+  "buriedTreasure_T2_set3": [
+   {
+    "itemBlueprint": "item_medkit",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 5,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_increasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 150,
+    "countMax": 200
+   }
+  ],
+  "buriedTreasure_T2_set4": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 400,
+    "countMax": 500
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 150,
+    "countMax": 180
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_revolverQuickReloadEightShot",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 40,
+    "countMax": 60
+   }
+  ],
+  "buriedTreasure_T2_set5": [
+   {
+    "itemBlueprint": "Old_JacketT3",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_sniperRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo_highPenetration",
+    "countMin": 8,
+    "countMax": 16
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "buriedTreasure_T2_set6": [
+   {
+    "itemBlueprint": "item_rocketLauncher",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rocketLauncherAmmoArmorPiercing",
+    "countMin": 4,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 600
+   },
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_medkit",
+    "countMin": 10,
+    "countMax": 15
+   }
+  ],
+  "buriedTreasure_T2_set7": [
+   {
+    "itemBlueprint": "item_rocketLauncher",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rocketLauncherAmmoHighExplosion",
+    "countMin": 2,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 600
+   },
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_medkit",
+    "countMin": 10,
+    "countMax": 15
+   }
+  ],
+  "weapons_container_resupplyAmmo_set1": [
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 100,
+    "countMax": 100
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 250,
+    "countMax": 250
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 75,
+    "countMax": 75
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo",
+    "countMin": 8,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "Old_Jacket",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_resupplyGuns_set1": [
+   {
+    "itemBlueprint": "item_rifleMusket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_revolverSmall",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunHandmade",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_decreasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "Old_Jacket",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_resupplyShells_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 80,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "Old_Jacket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "Old_Jacket",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBoxEntity_80mm_set": [
+   {
+    "itemBlueprint": "item_ironcladContainer80mm",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBoxEntity_70mm_set": [
+   {
+    "itemBlueprint": "item_ironcladContainer70mm",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBoxEntity_40mm_set": [
+   {
+    "itemBlueprint": "item_ironcladContainer40mm",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_80mm_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 10,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 4
+   }
+  ],
+  "ironcladLoot_lootBox_70mm_set1": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 10,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 4
+   }
+  ],
+  "ironcladLoot_lootBox_40mm_set1": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 5
+   }
+  ],
+  "ironcladLoot_lootBox_80mm_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 8,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 4
+   }
+  ],
+  "ironcladLoot_lootBox_70mm_set2": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 4
+   }
+  ],
+  "ironcladLoot_lootBox_40mm_set2": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 5
+   }
+  ],
+  "ironcladLoot_lootBox_80mm_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 8,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t3",
+    "countMin": 1,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 4
+   }
+  ],
+  "ironcladLoot_lootBox_70mm_set3": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t3",
+    "countMin": 1,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 3,
+    "countMax": 5
+   }
+  ],
+  "ironcladLoot_lootBox_40mm_set3": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t3",
+    "countMin": 1,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 5
+   }
+  ],
+  "ironcladLoot_lootBox_80mm_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 8,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_boostedEnergyBar",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 4
+   }
+  ],
+  "ironcladLoot_lootBox_70mm_set4": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 10,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_boostedEnergyBar",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 5
+   }
+  ],
+  "ironcladLoot_lootBox_40mm_set4": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_boostedEnergyBar",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 5
+   }
+  ],
+  "ironcladLoot_packedTurretT2_80mm_set": [
+   {
+    "itemBlueprint": "game_packedTurretT2Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT2_70mm_set": [
+   {
+    "itemBlueprint": "game_packedShotgunTurretT2Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT2_40mm_set": [
+   {
+    "itemBlueprint": "game_packedAutoTurretT2Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT3_80mm_set": [
+   {
+    "itemBlueprint": "game_packedTurretT3Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT3_70mm_set": [
+   {
+    "itemBlueprint": "game_packedShotgunTurretT3Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT3_40mm_set": [
+   {
+    "itemBlueprint": "game_packedAutoTurretT3Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_mandatotyAlloy_set": [
+   {
+    "itemBlueprint": "item_alloySteel",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_repairKitEntity_set": [
+   {
+    "itemBlueprint": "item_repairKit",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ]
+ },
+ "Voyage": {
+  "navalMine": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1_mineDrop",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "med_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "med_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 2,
+    "countMax": 3
+   }
+  ],
+  "med_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "med_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 25,
+    "countMax": 30
+   }
+  ],
+  "med_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "med_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 2,
+    "countMax": 3
+   }
+  ],
+  "med_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "med_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "med_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "MedKit",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceMixtures",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceFabric",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "resource_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 30,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "resource_container_lowEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 25,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "resource_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 35,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "resource_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 35,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 3,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "resource_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 35,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "resource_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 3,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "resource_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 60,
+    "countMax": 90
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   }
+  ],
+  "resource_container_midEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 60,
+    "countMax": 90
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 2
+   }
+  ],
+  "resource_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 65,
+    "countMax": 95
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "resource_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 65,
+    "countMax": 95
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 2
+   }
+  ],
+  "resource_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 70,
+    "countMax": 100
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "resource_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 70,
+    "countMax": 100
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 1,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 2
+   }
+  ],
+  "resource_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 75,
+    "countMax": 105
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "resource_container_highEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 75,
+    "countMax": 105
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "resource_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 80,
+    "countMax": 110
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "resource_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 80,
+    "countMax": 110
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 2
+   }
+  ],
+  "resource_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 85,
+    "countMax": 115
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 40,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "resource_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 85,
+    "countMax": 115
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 40,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceMetalParts",
+    "countMin": 30,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceGunpowder",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 1,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 2,
+    "countMax": 2
+   }
+  ],
+  "food_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "food_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "food_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "food_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "food_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "food_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "food_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "food_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "food_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 2
+   }
+  ],
+  "food_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 2
+   }
+  ],
+  "food_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "food_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "food_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "food_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceCoralDust",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "food_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceThreads",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanMeat",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "valuables_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 140,
+    "countMax": 170
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 2,
+    "countMax": 3
+   }
+  ],
+  "valuables_container_lowEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 140,
+    "countMax": 170
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 10,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 2,
+    "countMax": 3
+   }
+  ],
+  "valuables_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 140,
+    "countMax": 170
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "valuables_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 140,
+    "countMax": 170
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 10,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "valuables_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 140,
+    "countMax": 170
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "valuables_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 140,
+    "countMax": 170
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "valuables_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 30,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 6,
+    "countMax": 7
+   }
+  ],
+  "valuables_container_midEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 6,
+    "countMax": 7
+   }
+  ],
+  "valuables_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 30,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 6,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "valuables_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 6,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "valuables_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 30,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 6,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 2,
+    "countMax": 3
+   }
+  ],
+  "valuables_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 200,
+    "countMax": 225
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 20,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 6,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 2,
+    "countMax": 3
+   }
+  ],
+  "valuables_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 10,
+    "countMax": 12
+   }
+  ],
+  "valuables_container_highEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 12,
+    "countMax": 14
+   }
+  ],
+  "valuables_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 14,
+    "countMax": 16
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "valuables_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 12,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "valuables_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 12,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "valuables_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 12,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "valuables_container_highEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 12,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "game_keyIslandDoorGreen",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "valuables_container_highEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 270,
+    "countMax": 320
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceCoralPiece",
+    "countMin": 12,
+    "countMax": 14
+   },
+   {
+    "itemBlueprint": "item_resourceLeviathanSkin",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "ArtefactCrystal",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "weapons_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_rifleMusket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "weapons_container_lowEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_revolverSmall",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "weapons_container_lowEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_decreasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "weapons_container_lowEffort_T1_set4": [
+   {
+    "itemBlueprint": "item_shotgunHandmade",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "weapons_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_rifleMusket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 3,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_revolverSmall",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 3,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_lowEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_decreasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 3,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_lowEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_shotgunHandmade",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 3,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 4,
+    "countMax": 6
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "weapons_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 4,
+    "countMax": 6
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "weapons_container_lowEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "weapons_container_lowEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 25,
+    "countMax": 35
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 4,
+    "countMax": 6
+   }
+  ],
+  "weapons_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_rifleMusket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   }
+  ],
+  "weapons_container_midEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_revolverSmall",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   }
+  ],
+  "weapons_container_midEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_decreasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 30,
+    "countMax": 35
+   }
+  ],
+  "weapons_container_midEffort_T1_set4": [
+   {
+    "itemBlueprint": "item_shotgunHandmade",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   }
+  ],
+  "weapons_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "weapons_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "weapons_container_midEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "weapons_container_midEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "weapons_container_midEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_sniperRifle_ironSights",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo",
+    "countMin": 4,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "weapons_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_highVelocity",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_midEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_midEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo_slug",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_midEffort_T3_set5": [
+   {
+    "itemBlueprint": "item_sniperRifle_ironSights",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo_highPenetration",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_highVelocity",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "weapons_container_highEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "weapons_container_highEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "weapons_container_highEffort_T1_set4": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo_slug",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "weapons_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_Armor",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 35,
+    "countMax": 45
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo_explosive",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_highVelocity",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_rifleMusketClip",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "weapons_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_increasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "weapons_container_highEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_rifleRepeaterAperture",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "weapons_container_highEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_revolverQuickReload",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_highVelocity",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "weapons_container_highEffort_T3_set5": [
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo_explosive",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T3_set6": [
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_Armor",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_highEffort_T3_set7": [
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "weapons_container_highEffort_T3_set8": [
+   {
+    "itemBlueprint": "item_sniperRifle_ironSights",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo_highPenetration",
+    "countMin": 5,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceScrappedAmmo",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceHighGradeGunpowder",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "shells_container_lowEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "shells_container_lowEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "shells_container_lowEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "shells_container_lowEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_lowEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_lowEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_lowEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_lowEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_lowEffort_T2_set6": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_lowEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_lowEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_lowEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_EMP",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_lowEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 5,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 3,
+    "countMax": 4
+   }
+  ],
+  "shells_container_midEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   }
+  ],
+  "shells_container_midEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   }
+  ],
+  "shells_container_midEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   }
+  ],
+  "shells_container_midEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "shells_container_midEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "shells_container_midEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 7,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "shells_container_midEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 7,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "shells_container_midEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "shells_container_midEffort_T2_set6": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 7,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   }
+  ],
+  "shells_container_midEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 2,
+    "countMax": 3
+   }
+  ],
+  "shells_container_midEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "shells_container_midEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_EMP",
+    "countMin": 2,
+    "countMax": 2
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 40,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "shells_container_midEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 10,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 8,
+    "countMax": 9
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "shells_container_highEffort_T1_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "shells_container_highEffort_T1_set2": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "shells_container_highEffort_T1_set3": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 65,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   }
+  ],
+  "shells_container_highEffort_T2_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 65,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "shells_container_highEffort_T2_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "shells_container_highEffort_T2_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 10,
+    "countMax": 13
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "shells_container_highEffort_T2_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 10,
+    "countMax": 13
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "shells_container_highEffort_T2_set5": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 18,
+    "countMax": 22
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "shells_container_highEffort_T2_set6": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 10,
+    "countMax": 13
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   }
+  ],
+  "shells_container_highEffort_T3_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 65,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 3,
+    "countMax": 3
+   }
+  ],
+  "shells_container_highEffort_T3_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 25,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 45,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "shells_container_highEffort_T3_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_EMP",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 65,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "shells_container_highEffort_T3_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 40,
+    "countMax": 55
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 3,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_resourceFabricScraps",
+    "countMin": 35,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_resourceMetalRods",
+    "countMin": 14,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_resourceReinforcedLeatherStrips",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "mobLoot_ghoulMelee_set1": [
+   {
+    "itemBlueprint": "game_coinCrownPile_10",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMelee_set2": [
+   {
+    "itemBlueprint": "game_ValuablePiles01_mobDrop",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMelee_set3": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1_mobDrop",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMelee_set4": [
+   {
+    "itemBlueprint": "item_resourceOpticLenses",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMelee_set5": [
+   {
+    "itemBlueprint": "item_weirdCoral",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulMeleeShovel_set1": [
+   {
+    "itemBlueprint": "game_treasureShovel",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set1": [
+   {
+    "itemBlueprint": "item_pistolAmmoMobDrop",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set2": [
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set3": [
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set4": [
+   {
+    "itemBlueprint": "item_revolverQuickReloadEightShot",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set5": [
+   {
+    "itemBlueprint": "game_keyLockedBox",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "mobLoot_ghoulRange_set6": [
+   {
+    "itemBlueprint": "item_weirdCoral",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "aurogenCrystal_set": [
+   {
+    "itemBlueprint": "item_crystalHandles",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "buriedTreasure_T1_set1": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 120,
+    "countMax": 160
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 30,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 10,
+    "countMax": 15
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 500
+   }
+  ],
+  "buriedTreasure_T1_set2": [
+   {
+    "itemBlueprint": "item_medkit",
+    "countMin": 7,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_repeaterRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 500
+   }
+  ],
+  "buriedTreasure_T1_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 3,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_semiAutomaticPistol",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 130,
+    "countMax": 150
+   }
+  ],
+  "buriedTreasure_T1_set4": [
+   {
+    "itemBlueprint": "Old_JacketT2",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 1,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_shotgun",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 50,
+    "countMax": 50
+   },
+   {
+    "itemBlueprint": "item_rocketLauncherAmmoArmorPiercing",
+    "countMin": 1,
+    "countMax": 4
+   }
+  ],
+  "buriedTreasure_T1_set5": [
+   {
+    "itemBlueprint": "Old_JacketT2",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifle_ironSights",
+    "countMin": 1,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo",
+    "countMin": 8,
+    "countMax": 12
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 400
+   }
+  ],
+  "buriedTreasure_T1_set6": [
+   {
+    "itemBlueprint": "Old_JacketT2",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleMusketClip",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_highVelocity",
+    "countMin": 20,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 400,
+    "countMax": 500
+   }
+  ],
+  "buriedTreasure_T2_set1": [
+   {
+    "itemBlueprint": "Old_JacketT3",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunTriplet",
+    "countMin": 1,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 30,
+    "countMax": 40
+   },
+   {
+    "itemBlueprint": "item_c4Dynamite",
+    "countMin": 2,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 500,
+    "countMax": 700
+   }
+  ],
+  "buriedTreasure_T2_set2": [
+   {
+    "itemBlueprint": "item_resourceMetal_t1",
+    "countMin": 200,
+    "countMax": 300
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t2",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t3",
+    "countMin": 1,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_rifleRepeaterAperture",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rifleAmmo_Armor",
+    "countMin": 30,
+    "countMax": 50
+   }
+  ],
+  "buriedTreasure_T2_set3": [
+   {
+    "itemBlueprint": "item_medkit",
+    "countMin": 15,
+    "countMax": 20
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 5,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_increasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 40,
+    "countMax": 60
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 150,
+    "countMax": 200
+   }
+  ],
+  "buriedTreasure_T2_set4": [
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 400,
+    "countMax": 500
+   },
+   {
+    "itemBlueprint": "item_smallValuables",
+    "countMin": 150,
+    "countMax": 180
+   },
+   {
+    "itemBlueprint": "item_valuablePapers",
+    "countMin": 80,
+    "countMax": 120
+   },
+   {
+    "itemBlueprint": "item_revolverQuickReloadEightShot",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo_Armor",
+    "countMin": 40,
+    "countMax": 60
+   }
+  ],
+  "buriedTreasure_T2_set5": [
+   {
+    "itemBlueprint": "Old_JacketT3",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_grenadeContact",
+    "countMin": 2,
+    "countMax": 3
+   },
+   {
+    "itemBlueprint": "item_sniperRifle",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo_highPenetration",
+    "countMin": 8,
+    "countMax": 16
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 15,
+    "countMax": 20
+   }
+  ],
+  "buriedTreasure_T2_set6": [
+   {
+    "itemBlueprint": "item_rocketLauncher",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rocketLauncherAmmoArmorPiercing",
+    "countMin": 4,
+    "countMax": 5
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 600
+   },
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_medkit",
+    "countMin": 10,
+    "countMax": 15
+   }
+  ],
+  "buriedTreasure_T2_set7": [
+   {
+    "itemBlueprint": "item_rocketLauncher",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_rocketLauncherAmmoHighExplosion",
+    "countMin": 2,
+    "countMax": 4
+   },
+   {
+    "itemBlueprint": "item_coinCrown",
+    "countMin": 300,
+    "countMax": 600
+   },
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_medkit",
+    "countMin": 10,
+    "countMax": 15
+   }
+  ],
+  "weapons_container_resupplyAmmo_set1": [
+   {
+    "itemBlueprint": "item_rifleAmmo",
+    "countMin": 100,
+    "countMax": 100
+   },
+   {
+    "itemBlueprint": "item_pistolAmmo",
+    "countMin": 250,
+    "countMax": 250
+   },
+   {
+    "itemBlueprint": "item_shotgunAmmo",
+    "countMin": 75,
+    "countMax": 75
+   },
+   {
+    "itemBlueprint": "item_sniperRifleAmmo",
+    "countMin": 8,
+    "countMax": 8
+   },
+   {
+    "itemBlueprint": "Old_Jacket",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_resupplyGuns_set1": [
+   {
+    "itemBlueprint": "item_rifleMusket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_revolverSmall",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_shotgunHandmade",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_semiAutomaticPistol_decreasedMag",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "Old_Jacket",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "weapons_container_resupplyShells_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "item_smallCannonAmmo",
+    "countMin": 80,
+    "countMax": 80
+   },
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo",
+    "countMin": 30,
+    "countMax": 30
+   },
+   {
+    "itemBlueprint": "Old_Jacket",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "Old_Jacket",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBoxEntity_80mm_set": [
+   {
+    "itemBlueprint": "item_ironcladContainer80mm",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBoxEntity_70mm_set": [
+   {
+    "itemBlueprint": "item_ironcladContainer70mm",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBoxEntity_40mm_set": [
+   {
+    "itemBlueprint": "item_ironcladContainer40mm",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_80mm_set1": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 3,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 5,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_70mm_set1": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 3,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 5,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_40mm_set1": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 5,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "ironcladLoot_lootBox_80mm_set2": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 4,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 5,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_70mm_set2": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 5,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_40mm_set2": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceWeaponParts",
+    "countMin": 5,
+    "countMax": 10
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "ironcladLoot_lootBox_80mm_set3": [
+   {
+    "itemBlueprint": "item_turretAmmo_highVelocity",
+    "countMin": 4,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t3",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_70mm_set3": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_smoke",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t3",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_energyBar",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_40mm_set3": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo_lowRecoil",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_resourceMetal_t3",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "ironcladLoot_lootBox_80mm_set4": [
+   {
+    "itemBlueprint": "item_turretAmmo_delayedDetonation",
+    "countMin": 4,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_boostedEnergyBar",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "ironcladLoot_lootBox_70mm_set4": [
+   {
+    "itemBlueprint": "item_shotgunTurretAmmo_slug",
+    "countMin": 3,
+    "countMax": 7
+   },
+   {
+    "itemBlueprint": "item_boostedEnergyBar",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_40mm_set4": [
+   {
+    "itemBlueprint": "item_smallCannonAmmo_longRange",
+    "countMin": 15,
+    "countMax": 25
+   },
+   {
+    "itemBlueprint": "item_boostedEnergyBar",
+    "countMin": 1,
+    "countMax": 1
+   },
+   {
+    "itemBlueprint": "item_foodCan",
+    "countMin": 1,
+    "countMax": 3
+   }
+  ],
+  "ironcladLoot_packedTurretT2_80mm_set": [
+   {
+    "itemBlueprint": "game_packedTurretT2Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT2_70mm_set": [
+   {
+    "itemBlueprint": "game_packedShotgunTurretT2Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT2_40mm_set": [
+   {
+    "itemBlueprint": "game_packedAutoTurretT2Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT3_80mm_set": [
+   {
+    "itemBlueprint": "game_packedTurretT3Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT3_70mm_set": [
+   {
+    "itemBlueprint": "game_packedShotgunTurretT3Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_packedTurretT3_40mm_set": [
+   {
+    "itemBlueprint": "game_packedAutoTurretT3Container",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_lootBox_mandatotyAlloy_set": [
+   {
+    "itemBlueprint": "item_alloySteel",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ],
+  "ironcladLoot_repairKitEntity_set": [
+   {
+    "itemBlueprint": "item_repairKit",
+    "countMin": 1,
+    "countMax": 1
+   }
+  ]
+ }
+}

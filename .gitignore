@@ -1,0 +1,5 @@
+venv/
+work/
+viewer/assets/
+__pycache__/
+*.pyc
