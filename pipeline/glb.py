@@ -40,8 +40,30 @@ def to_gltf(V):
     return out
 
 
+def weld(V, F, decimals=5):
+    """Merge coincident vertices by rounded position and remap faces.
+
+    Unity's OBJ export (via parse_obj_submeshes) splits vertices at UV/smoothing/submesh
+    seams, so a single flat panel arrives as several patches that only *look* joined —
+    coincident in space, distinct indices. QEM reads every such seam as an open boundary
+    and, with no border lock, collapses those free edges independently, tearing holes in
+    the panel. Welding turns the fake seams into genuine interior edges before decimation.
+    Degenerate faces (two corners collapsing onto one welded vertex) are dropped.
+    """
+    key = np.round(V, decimals)
+    uniq, inv = np.unique(key, axis=0, return_inverse=True)
+    inv = inv.ravel()                                  # numpy 2.0 returns inverse with a trailing axis
+    Vw = V[np.unique(inv, return_index=True)[1]]      # keep one original position per weld group
+    Fw = inv[F]
+    Fw = Fw[(Fw[:, 0] != Fw[:, 1]) & (Fw[:, 1] != Fw[:, 2]) & (Fw[:, 0] != Fw[:, 2])]
+    return Vw.astype(V.dtype), Fw.astype(F.dtype)
+
+
 def qem_decimate(V, F, reduce):
     import fast_simplification as fsimp
+    V, F = weld(V, F)                                   # weld seams so QEM doesn't tear the panel
+    if len(F) == 0:
+        return V.astype(np.float32), F.astype(np.int64)
     Vo, Fo = fsimp.simplify(V.astype(np.float32), F.astype(np.int64), target_reduction=float(reduce))
     return Vo.astype(np.float32), Fo.astype(np.int64)
 
