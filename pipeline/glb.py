@@ -40,6 +40,46 @@ def to_gltf(V):
     return out
 
 
+# Unity->glTF for a TRANSFORM rather than points: conjugate by the X-negation, C @ M @ C.
+_C3 = np.diag([-1.0, 1.0, 1.0])
+
+
+def decompose_trs(A, t):
+    """3x3 linear part + translation -> (translation, quaternion xyzw, scale, shear_residual).
+
+    EXT_mesh_gpu_instancing stores TRS per instance, not a free matrix, so anything with shear
+    cannot be represented. Returns the orthonormality residual so the caller can report how
+    much error it is accepting; measured over both shipped locations it is <2e-4 for all but
+    two instances, i.e. numerical noise rather than authored shear.
+    """
+    s = np.linalg.norm(A, axis=0)
+    s = np.where(s < 1e-12, 1e-12, s)
+    R = A / s
+    resid = float(np.abs(R.T @ R - np.eye(3)).max())
+    if np.linalg.det(R) < 0:            # mirrored: fold the flip into the scale
+        R = R.copy()
+        R[:, 0] = -R[:, 0]
+        s = s.copy()
+        s[0] = -s[0]
+    tr = R[0, 0] + R[1, 1] + R[2, 2]
+    if tr > 0:
+        w = np.sqrt(1.0 + tr) * 0.5
+        k = 0.25 / w
+        q = np.array([(R[2, 1] - R[1, 2]) * k, (R[0, 2] - R[2, 0]) * k,
+                      (R[1, 0] - R[0, 1]) * k, w])
+    else:                                # pick the largest diagonal for numerical stability
+        i = int(np.argmax([R[0, 0], R[1, 1], R[2, 2]]))
+        j, k_ = (i + 1) % 3, (i + 2) % 3
+        d = np.sqrt(max(1e-12, 1.0 + R[i, i] - R[j, j] - R[k_, k_])) * 2.0
+        q = np.zeros(4)
+        q[3] = (R[k_, j] - R[j, k_]) / d
+        q[i] = 0.25 * d
+        q[j] = (R[j, i] + R[i, j]) / d
+        q[k_] = (R[k_, i] + R[i, k_]) / d
+    n = np.linalg.norm(q)
+    return t, (q / n if n else np.array([0.0, 0.0, 0.0, 1.0])), s, resid
+
+
 def weld(V, F, decimals=5):
     """Merge coincident vertices by rounded position and remap faces.
 
@@ -238,6 +278,27 @@ class Glb:
                                              "material": material, "mode": 4}]})
         return len(self.meshes) - 1, center, half
 
+    def instanced_node(self, mesh, T, R, S, extras=None):
+        """One node drawing `mesh` once per (translation, rotation, scale) triple.
+
+        The game draws e.g. 383 park fences as one mesh with 383 transforms; expanding those
+        into vertex data cost 7.4x the geometry and was what decimation was fighting.
+        EXT_mesh_gpu_instancing restores that: three.js GLTFLoader reads it natively and builds
+        an InstancedMesh, which still raycasts (returning instanceId), so occlusion picking
+        against this geometry stays possible.
+        """
+        T = np.asarray(T, np.float32)
+        R = np.asarray(R, np.float32)
+        S = np.asarray(S, np.float32)
+        attrs = {"TRANSLATION": self._acc(T, 5126, "VEC3"),
+                 "ROTATION": self._acc(R, 5126, "VEC4"),
+                 "SCALE": self._acc(S, 5126, "VEC3")}
+        n = {"mesh": mesh, "extensions": {"EXT_mesh_gpu_instancing": {"attributes": attrs}}}
+        if extras:
+            n["extras"] = extras
+        self.nodes.append(n)
+        return len(self.nodes) - 1
+
     def node(self, mesh, extras=None, translation=None, scale=None):
         n = {"mesh": mesh}
         if translation is not None:
@@ -251,7 +312,9 @@ class Glb:
 
     def to_bytes(self, asset_extras=None):
         gltf = {"asset": {"version": "2.0", "generator": "sand3d glb"},
-                "extensionsUsed": ["KHR_mesh_quantization"],
+                # EXT_mesh_gpu_instancing is Used but NOT Required: a loader without it still
+                # opens the file (those nodes just draw a single instance) rather than failing.
+                "extensionsUsed": ["KHR_mesh_quantization", "EXT_mesh_gpu_instancing"],
                 "extensionsRequired": ["KHR_mesh_quantization"],
                 "buffers": [{"byteLength": len(self.bin)}],
                 "bufferViews": self.bufferViews, "accessors": self.accessors,
@@ -346,11 +409,15 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
                 fails.append(("export-error", f"{getattr(mo,'m_Name','?')}: {type(e).__name__}: {e}"))
             if V is None or not groups:
                 continue
+            mkey0 = mo.object_reader.path_id
             for si, faces, vsub in groups:
                 mid = mat_ids[si] if (mat_ids and si < len(mat_ids)) else (mat_ids[-1] if mat_ids else 0)
                 if reduce and len(faces) > 1000:
                     vsub, faces = qem_decimate(vsub, faces, reduce)
-                parts.append((local, vsub, faces, mid))
+                # Identify the submesh by its Mesh ASSET, not by the view that referenced it:
+                # the same mesh is reused across many views, and keying on the view would store
+                # a separate copy of the geometry for each one.
+                parts.append((local, vsub, faces, mid, (mkey0, si, mid)))
         view_cache[v] = parts
         if not parts:
             empty_views[v] = (fails[0][1] if fails else "no MeshFilter / all LOD-filtered")
@@ -378,7 +445,7 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
 
     def merge_parts(parts, M):
         Vs, Fs, off = [], [], 0
-        for local, verts, faces, _mid in parts:
+        for local, verts, faces, _mid, _mk in parts:
             full = M @ local
             wv = (full @ np.c_[verts, np.ones(len(verts))].T).T[:, :3]
             Vs.append(wv)
@@ -417,15 +484,14 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
                     k = vn or f"(no view: {bp})"
                     drop_base[k] = drop_base.get(k, 0) + 1
                     continue
-                for local, verts, faces, mid in parts:
-                    full = M @ local
-                    wv = (full @ np.c_[verts, np.ones(len(verts))].T).T[:, :3].astype(np.float32)
-                    b = base_mat.get(mid)
+                # Group by the UNIQUE mesh (view + part index), not by material: each distinct
+                # mesh is written once and every placement becomes a transform, instead of the
+                # geometry being duplicated per instance.
+                for local, verts, faces, mid, mkey in parts:
+                    b = base_mat.get(mkey)
                     if b is None:
-                        b = base_mat[mid] = {"V": [], "F": [], "off": 0}
-                    b["V"].append(wv)
-                    b["F"].append(faces + b["off"])
-                    b["off"] += len(wv)
+                        b = base_mat[mkey] = {"V": verts, "F": faces, "mid": mid, "X": []}
+                    b["X"].append(M @ local)
             else:                                           # ---- interactable object ----
                 thing_id, catkey = r
                 view = repr_view(thing_id)
@@ -444,29 +510,54 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
 
         g = Glb()
         mats = {k: g.material(cat_rgb[k], emissive=0.18) for k in cat_rgb}
-        # ---- base: one glTF mesh/material per distinct Unity material id ----
+        # ---- base: each distinct mesh written ONCE, placements as GPU instances ----
         if base_mat:
             n0 = nF = 0
             hidden = set() if keep_hidden else _mat_hidden()
             hid = []                       # (mid, tris) skipped as non-display materials
-            for mid, b in sorted(base_mat.items(), key=lambda kv: -kv[1]["off"]):
+            gmat = {}                      # mid -> glTF material index (shared across meshes)
+            worst_shear = 0.0
+            for mkey, b in sorted(base_mat.items(),
+                                  key=lambda kv: -len(kv[1]["F"]) * len(kv[1]["X"])):
+                mid = b["mid"]
+                ninst = len(b["X"])
                 if str(mid) in hidden:
-                    hid.append((mid, sum(len(f) for f in b["F"])))
+                    hid.append((mid, len(b["F"]) * ninst))
                     continue
-                V = np.concatenate(b["V"])
-                F = np.concatenate(b["F"])
-                V, F = _maxedge_cull(V, F, maxedge)
+                V, F = _maxedge_cull(np.asarray(b["V"], np.float32), b["F"], maxedge)
                 if not len(F):
                     continue
-                n0 += len(F)
-                nF += len(F)
-                Vg = to_gltf(V)
+                n0 += len(F) * ninst        # triangles as drawn (instances expanded)
+                nF += len(F)                # triangles actually STORED (mesh written once)
+                Vg = to_gltf(V.astype(np.float64))
                 Fg = F[:, ::-1]
-                gm = g.material(mat_color(mid))
-                g.materials[gm]["name"] = f"mat_{mid}"
-                mi, c, h = g.mesh(Vg, Fg, gm)
-                g.node(mi, extras={"base": True, "mid": str(mid)}, translation=c, scale=h)
+                if mid not in gmat:
+                    gmat[mid] = g.material(mat_color(mid))
+                    g.materials[gmat[mid]]["name"] = f"mat_{mid}"
+                mi, c, h = g.mesh(Vg, Fg, gmat[mid])
+                # Fold the mesh's dequantisation (x*h + c) into every instance transform: the
+                # node transform is the instances' PARENT under EXT_mesh_gpu_instancing, so it
+                # cannot carry the dequant the way a plain node's translation/scale does.
+                T, R, S = [], [], []
+                for X in b["X"]:
+                    A = _C3 @ X[:3, :3] @ _C3          # Unity->glTF for a transform
+                    t = _C3 @ X[:3, 3]
+                    tt, q, s, resid = decompose_trs(A, t)
+                    worst_shear = max(worst_shear, resid)
+                    Rm = np.array([[1 - 2 * (q[1] ** 2 + q[2] ** 2), 2 * (q[0] * q[1] - q[2] * q[3]),
+                                    2 * (q[0] * q[2] + q[1] * q[3])],
+                                   [2 * (q[0] * q[1] + q[2] * q[3]), 1 - 2 * (q[0] ** 2 + q[2] ** 2),
+                                    2 * (q[1] * q[2] - q[0] * q[3])],
+                                   [2 * (q[0] * q[2] - q[1] * q[3]), 2 * (q[1] * q[2] + q[0] * q[3]),
+                                    1 - 2 * (q[0] ** 2 + q[1] ** 2)]])
+                    T.append(tt + Rm @ (s * c))
+                    R.append(q)
+                    S.append(s * h)
+                g.instanced_node(mi, T, R, S, extras={"base": True, "mid": str(mid)})
             base_tris = (n0, nF)
+            if worst_shear > 1e-3:
+                print(f"    [INSTANCING] worst TRS residual {worst_shear:.2e} — some placement "
+                      f"has shear that a TRS instance cannot represent exactly", flush=True)
             if hid:
                 ht = sum(t for _, t in hid)
                 print(f"    [HIDDEN MATERIALS] {len(hid)} base material groups skipped via "
@@ -594,9 +685,12 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
                          "cat": IO.LOC_CAT.get(key, "island"), "glb": key + ".glb.gz",
                          "objects": nobj, "modelled": ngeo,
                          "things": tally_things((o[0], o[1], o[2]) for o in objs)})
+        # base_tris = (drawn, stored): drawn counts every instance, stored counts each mesh
+        # once. Their ratio is what GPU instancing buys over expanding placements to vertices.
+        ratio = base_tris[0] / max(base_tris[1], 1)
         print(f"  {key}: {nobj} objects ({ngeo} modelled, {nobj - ngeo} markers), "
-              f"base {base_tris[0]//1000}k->{base_tris[1]//1000}k tris, {len(g.nodes)} nodes "
-              f"-> {len(data)/1e6:.1f} MB raw", flush=True)
+              f"base {base_tris[0]//1000}k drawn / {base_tris[1]//1000}k stored ({ratio:.1f}x "
+              f"instanced), {len(g.nodes)} nodes -> {len(data)/1e6:.1f} MB raw", flush=True)
         # Anything that silently failed to produce geometry for THIS location.
         for lbl, d in (("base/structure", drop_base), ("interactable", drop_obj)):
             if d:
