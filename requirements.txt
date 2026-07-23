@@ -1,8 +1,8 @@
-# sand3d extraction pipeline dependencies (Python 3.9+).
+# sand-map-extractor pipeline dependencies (Python 3.9+).
 # Install:  python -m venv venv && venv/bin/pip install -r requirements.txt
 #
-# The viewer itself (viewer/index.html + viewer/serve.py) needs NOTHING from this list —
-# serve.py uses only the standard library. These are for the extraction step (extract.py).
+# These are for the extraction step (extract.py) only. Serving the baked assets needs nothing
+# from this list — that is the consuming web app's job (see README, "Deploy the bake").
 
 UnityPy>=1.20        # Unity asset-bundle reader + IL2CPP TypeTreeGenerator
 TypeTreeGeneratorAPI  # required by UnityPy>=1.25 to read IL2CPP type trees; it does NOT

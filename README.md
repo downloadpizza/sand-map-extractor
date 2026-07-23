@@ -1,21 +1,15 @@
-# SAND 3D location viewer — standalone extractor + web viewer
+# sand-map-extractor — SAND 3D location extractor
 
-A self-contained tool that reads the game **SAND**'s installed files and produces a browser-based,
-fly-around 3D viewer of every placeable location (islands, forts, POIs, events). Each location
-becomes one compressed `.glb` — a flat-shaded terrain/structure **base mesh** plus every
-interactable object as its real model, tinted by category, clickable for `{label, category,
-blueprint}` and searchable. Spawn-only things with no mesh (enemy / mission points) show as small
+A self-contained tool that reads the game **SAND**'s installed files and bakes browser-ready 3D
+assets for every placeable location (islands, forts, POIs, events). Each location becomes one
+compressed `.glb` — a flat-shaded terrain/structure **base mesh** plus every interactable object as
+its real model, tinted by category, carrying `{label, category, blueprint}` for a viewer to make
+clickable and searchable. Spawn-only things with no mesh (enemy / mission points) show as small
 per-category markers.
 
-There are two halves, and they are independent:
-
-1. **`extract.py`** — the extractor. Reads the game install and bakes the viewer's assets. Needs
-   Python + the packages in `requirements.txt`, and a copy of the game.
-2. **`viewer/`** — the web viewer (`index.html` + `serve.py`). Once the assets are baked into it,
-   this folder is all you need to serve. It needs no Python packages (just a browser).
-
-If someone only wants to *look* at an already-baked viewer, hand them the `viewer/` folder. If they
-want to *regenerate* it, they need the whole thing plus the game.
+This repo is the **extractor only** — it produces assets, it does not display them. Rendering is the
+job of a separate web app (see "Deploy the bake" below). Running it needs Python + the packages in
+`requirements.txt`, and a local copy of the game.
 
 ---
 
@@ -45,8 +39,8 @@ they sit on is our reconstruction and may be visibly off. Do not read precise el
 terrain. This is a genuine open problem, not a tuning knob — please don't "fix" it by shifting or
 scaling the whole surface (that has been tried; the error is a shape mismatch, not an offset).
 
-You can toggle the terrain off in the viewer (the "Hide terrain" button) if you only care about the
-objects.
+The terrain is emitted as its own node in each `.glb`, so a viewer can hide it (the wiki map's "Hide
+terrain" button does exactly that) if you only care about the objects.
 
 ---
 
@@ -60,9 +54,11 @@ objects.
   - `GameAssembly.dll`
   - `Sand_Data/il2cpp_data/Metadata/global-metadata.dat`
   - `Sand_Data/StreamingAssets/aa/StandaloneWindows64/` — the asset bundles (~7 GB)
-- A modern **Chromium browser** (Chrome / Edge) to view — the viewer inflates the gzipped GLBs with
-  `DecompressionStream`, which Firefox/Safari historically lack. It also loads three.js from a CDN,
-  so the *first* open wants internet.
+
+Nothing else: the extractor reads local files only — no network, and the game process is never
+launched. (Note for whoever *displays* the output: the `.glb.gz` files are gzip-compressed, so a
+browser-side viewer typically inflates them with `DecompressionStream`, which Chrome/Edge support
+and Firefox/Safari historically lack.)
 
 > **Note on the Unity/game version.** This build targets SAND on Unity `6000.0.40f1`. If a game
 > update changes the Unity version, edit `UNITY` at the top of `pipeline/config.py`. The extractor
@@ -73,7 +69,7 @@ objects.
 ## Install
 
 ```bash
-cd sand3d
+cd sand-map-extractor
 python -m venv venv
 venv/bin/pip install -r requirements.txt        # Windows: venv\Scripts\pip install -r requirements.txt
 ```
@@ -97,16 +93,15 @@ directory is derived from `--game` automatically; override it with `--bundles` (
 if your bundles live elsewhere.
 
 This discovers every location, then runs five stages. The intermediate results are cached under
-`work/`; the browser-ready output lands in `viewer/assets/` (kept separate from the viewer's own
-`index.html` / `serve.py`, which live in the `viewer/` root):
+`work/`; the browser-ready output lands in `assets/`:
 
 ```
 roster    -> discover all islands/forts/POIs/events from the game's roster configs
 instances -> placed objects per location            (work/instances/*.json)
 sand      -> terrain surface (see caveat above)      (work/sand/*.npz)
 proc      -> spline floors/walls/fences              (work/proc/*.json)
-glb       -> one <location>.glb.gz + manifest.json   (viewer/assets/*.glb.gz)
-spawns    -> spawner -> loot side table              (viewer/assets/spawns.json)
+glb       -> one <location>.glb.gz + manifest.json   (assets/*.glb.gz)
+spawns    -> spawner -> loot side table              (assets/spawns.json)
 ```
 
 A full run over all ~60 locations reads the whole ~7 GB bundle set and takes a while (tens of
@@ -130,32 +125,34 @@ python extract.py --game … --no-dune                      # terrain = stamp re
 - `--reduce` (0–1) is the base-terrain QEM decimation target (fraction of triangles removed; preserves
   walls/edges, drops flat-surface detail; objects always keep full detail).
 
-## View it
+## Deploy the bake
 
-The bake wrote the assets into `viewer/assets/`; serve the `viewer/` root:
+A bake produces three kinds of file in `--out` (default `./assets`), and that is the whole contract
+with whatever displays them:
+
+| File | What |
+|------|------|
+| `manifest.json` | metadata for every baked location (names, glb paths, categories, object counts) |
+| `<location>.glb.gz` | one gzipped GLB per location |
+| `spawns.json` | spawner → loot side table for click-panel tooltips |
+
+Copy the **contents** of that folder into the static directory your map viewer serves them from, or
+bake straight into it:
 
 ```bash
-cd viewer
-python serve.py            # serves http://localhost:8000/ with caching disabled
+python extract.py --game … --out /path/to/your-webapp/public/map
 ```
 
-Open **http://localhost:8000/** in Chrome/Edge. Controls: drag = orbit, scroll = zoom, right-drag =
-pan, **WASD / QE = fly** (hold Shift for slow), hover = tooltip, click = inspect, sidebar = filter by
-category / search, "Hide terrain" toggles the sand.
-
-`serve.py` uses only the Python standard library — no venv needed just to view. Any static file
-server works too (`python -m http.server`), but `serve.py` disables caching so re-bakes show up
-immediately. `file://` does **not** work (browsers block `fetch()` of local files).
-
-To hand the viewer to someone else, zip up the `viewer/` folder after a bake — it is fully
-self-contained (aside from the three.js CDN fetch on first open).
+For the SAND wiki specifically, that target is `Sand-wiki/apps/wiki/public/map/`, served at
+`/map` — see that repo's `apps/wiki/public/map/README.md` for the local-vs-Vercel-Blob split (a full
+bake is ~500 MB, so real assets are served off-repo and are gitignored on both sides).
 
 ---
 
 ## How it works (layout)
 
 ```
-sand3d/
+sand-map-extractor/
 ├── extract.py            # the one CLI entry point (orchestrates all stages)
 ├── requirements.txt
 ├── README.md
@@ -180,10 +177,7 @@ sand3d/
 │   ├── biome_configs.json         # VoronoiDunes biome config (dune generator input)
 │   ├── spawn_detail.json          # spawner set weights + loot table ids
 │   └── loot_tables.json           # loot table id -> item drops
-└── viewer/               # servable root (only these two files are tracked source)
-    ├── index.html        # the three.js viewer (fetches everything from assets/)
-    ├── serve.py          # no-cache static server
-    └── assets/           # GENERATED by a bake: *.glb.gz + manifest.json + spawns.json (gitignored)
+└── assets/               # GENERATED by a bake: *.glb.gz + manifest.json + spawns.json (gitignored)
 ```
 
 The extractor builds Unity typetrees live from `GameAssembly.dll` + `global-metadata.dat`, so it
@@ -191,7 +185,7 @@ reads the bundles without any prebaked schema. The files under `data/` are **der
 tables** extracted from a specific game build (used for object naming/classification, material
 colours, and the biome config). They are small and reasonably stable across builds, but a large game
 update could stale them (e.g. material colours are keyed by material id — if those change, unknown
-materials fall back to deterministic distinct colours, so the viewer still works, just less
+materials fall back to deterministic distinct colours, so the bake still succeeds, just less
 accurately). Regenerating them from scratch requires the fuller reverse-engineering toolkit this was
 carved out of.
 
@@ -199,8 +193,11 @@ carved out of.
 
 - **"input check failed"** — the extractor couldn't find `GameAssembly.dll`, the metadata, or the
   bundles. Check `--game` points at the folder that contains `GameAssembly.dll` and `Sand_Data/`.
-- **Viewer shows "Couldn't load manifest.json"** — you opened `index.html` over `file://`, or the
-  bake hasn't run. Serve the folder (`python serve.py`) and make sure `viewer/manifest.json` exists.
-- **Blank / no GLB inflate** — use Chrome or Edge; the viewer needs `DecompressionStream`.
-- **Terrain looks wrong** — expected; see the caveat at the top. Toggle it off with "Hide terrain".
+- **Your viewer can't load `manifest.json`** — the bake hasn't run, or its output was never copied
+  into the static dir the app serves. Check `--out` and that `manifest.json` sits alongside the
+  `.glb.gz` files.
+- **Blank / no GLB inflate** — the `.glb.gz` files need gzip inflation in the client; in a browser
+  that means Chrome or Edge (`DecompressionStream`), and the files must be served over http, not
+  `file://`.
+- **Terrain looks wrong** — expected; see the caveat at the top. Hide the terrain node.
 ```

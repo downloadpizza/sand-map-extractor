@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""sand3d — extract every SAND location (islands / forts / POIs / events) from the game files and
-bake the web viewer's assets.
+"""sand-map-extractor — extract every SAND location (islands / forts / POIs / events) from the game
+files and bake browser-ready 3D assets.
 
 One command, five stages, all driven off a location list REGENERATED from the game's own roster
 configs (never a hard-coded catalog):
@@ -9,11 +9,12 @@ configs (never a hard-coded catalog):
     instances -> stage A: placed EntityBlueprint instances per location   (work/instances/*.json)
     sand      -> faithful height-stamp + biome terrain surface            (work/sand/*.npz)
     proc      -> spline floors/walls/fences                               (work/proc/*.json)
-    glb       -> stage B: one .glb.gz per location + manifest.json        (viewer/*.glb.gz)
-    spawns    -> spawner->loot side table for the click panel             (viewer/spawns.json)
+    glb       -> stage B: one .glb.gz per location + manifest.json        (assets/*.glb.gz)
+    spawns    -> spawner->loot side table for the click panel             (assets/spawns.json)
 
 Point it at the game install (which provides GameAssembly.dll + global-metadata.dat + the asset
-bundles) and it writes everything the viewer/ folder needs to be served. See README.md.
+bundles) and it writes a self-contained assets/ folder for a consuming web app to serve. See
+README.md.
 
     python extract.py --game /path/to/Sand
     python extract.py --game /path/to/Sand --only poi_SmallShip1,island_Factorio
@@ -53,21 +54,25 @@ def discover_targets(roster_cats):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Extract + bake SAND locations for the web viewer.")
+    ap = argparse.ArgumentParser(description="Extract + bake SAND locations as browser-ready 3D assets.")
     ap.add_argument("--game", default=os.environ.get("SAND_GAME"),
                     help="game install dir (has GameAssembly.dll + Sand_Data/). Or set $SAND_GAME.")
     ap.add_argument("--bundles", default=os.environ.get("SAND_BUNDLES"),
                     help="asset-bundle dir. Default: <game>/Sand_Data/StreamingAssets/aa/StandaloneWindows64.")
-    ap.add_argument("--out", default=os.path.join(BASE, "viewer", "assets"),
+    ap.add_argument("--out", default=os.path.join(BASE, "assets"),
                     help="asset output dir (gets *.glb.gz, manifest.json, spawns.json). "
-                         "Default: ./viewer/assets — served under the viewer/ root by serve.py.")
+                         "Default: ./assets — point it straight at your web app's static dir "
+                         "to skip the copy step.")
     ap.add_argument("--work", default=os.path.join(BASE, "work"),
                     help="intermediate cache dir (instances/sand/proc). Default: ./work")
     ap.add_argument("--only", help="comma-separated location names to limit to (subset of the roster)")
     ap.add_argument("--stages", default=",".join(ALL_STAGES),
                     help=f"comma-separated subset of {ALL_STAGES} to run (default: all)")
-    ap.add_argument("--reduce", type=float, default=0.8,
-                    help="base-terrain QEM reduction 0..1 (fraction of triangles removed; 0 disables)")
+    ap.add_argument("--reduce", type=float, default=0.0,
+                    help="QEM reduction 0..1 applied to every submesh over 1000 faces (fraction of "
+                         "triangles removed). Defaults to 0 (off): placements are GPU-instanced, so "
+                         "the mesh is stored once regardless of how often it appears and decimating "
+                         "it buys little while costing detail. Kept as an escape hatch.")
     ap.add_argument("--dune-seed", type=int, default=1337, help="phase seed for the ISLAND-biome dune field")
     ap.add_argument("--dune-amp", type=float, default=1.0, help="scale on the data-derived dune amplitude")
     ap.add_argument("--no-dune", action="store_true", help="sand = poiHeight relief only (flat sea-level pad)")
@@ -139,8 +144,8 @@ def main():
         print("[spawns] building spawner/loot table…", flush=True)
         spawns.build(os.path.join(args.out, "spawns.json"))
 
-    print(f"\nDone. Assets in {args.out}. Serve the viewer:\n"
-          f"  cd {os.path.join(BASE, 'viewer')}\n  python serve.py\nthen open http://localhost:8000/")
+    print(f"\nDone. Assets in {args.out}. Copy the contents into the static dir your map viewer "
+          f"serves them from (see README.md, \"Deploy the bake\").")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,14 @@
 venv/
 work/
-viewer/assets/
+assets/
 __pycache__/
 *.pyc
+
+# never commit anything copied out of a game install (bundles, GameAssembly.dll, metadata)
+gamefiles/
+extracted/
+Sand_Data/
+
+# local env / secrets
+.env
+.env.*
