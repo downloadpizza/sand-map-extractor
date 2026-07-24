@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
-"""Emit the nested blueprint -> spawn-options + loot table the viewer's click panel loads (spawns.json).
+"""Emit the nested blueprint -> spawn-options side table the viewer's click panel loads (spawns.json).
 
-A set/random spawner can turn into several items, each with a pick WEIGHT; loot containers each drop a
-known loot set. Joins epb_component_index (via objects.resolve), spawn_detail and loot_tables into one
-small side file — no GLB re-bake needed. Pure JSON join (no game bundles). Ported from make_spawn_table.py.
+A set/random spawner can turn into several items, each with a pick WEIGHT. Joins epb_component_index
+(via objects.resolve) and spawn_detail into one small side file — no GLB re-bake needed. Pure JSON join
+(no game bundles). Ported from make_spawn_table.py.
+
+Loot is NOT baked here anymore. It used to bake a flat UNION of every loot-table row a container could
+drop, which reads as "this is what's inside" — but the game rolls ONE weighted set and grants that set
+(LootSetupDataComponent.RollEntry), so the union misrepresents the contents (the pile baked 52 rows yet
+yields 5-6). The wiki now owns loot: it serves the real per-set structure from map-loot.json, keyed by
+the same blueprint id (o.userData.b) carried below. Keep that id and the spawner members — they are the
+whole join surface between this extractor and the wiki.
 """
 import os
 import json
@@ -11,34 +18,6 @@ import json
 from . import objects as IO
 
 DETAIL = json.load(open(os.path.join(IO.DATA, "spawn_detail.json")))
-LOOT = json.load(open(os.path.join(IO.DATA, "loot_tables.json")))
-
-
-def _loot_for(member_bp):
-    d = DETAIL.get(member_bp, {})
-    rows, seen = [], set()
-    for lt in d.get("loot", []):
-        tid = lt.get("tableId")
-        storm = LOOT.get("Storm", {}).get(tid)
-        voy = LOOT.get("Voyage", {}).get(tid)
-        tbl = storm or voy
-        if not tbl:
-            continue
-        smap = {it.get("itemBlueprint"): it for it in (storm or [])}
-        vmap = {it.get("itemBlueprint"): it for it in (voy or [])}
-        for it in tbl:
-            ib = it.get("itemBlueprint")
-            if not ib:
-                continue
-            s = smap.get(ib, it)
-            v = vmap.get(ib, s)
-            row = (IO.label_for(ib), s.get("countMin"), s.get("countMax"),
-                   v.get("countMin"), v.get("countMax"))
-            if row in seen:
-                continue
-            seen.add(row)
-            rows.append(list(row))
-    return rows
 
 
 def _member(bp, weight=None, count=None, total=None):
@@ -84,9 +63,6 @@ def build(out_path):
         m = _members_of(bp)
         if m:
             ent["m"] = m
-        loot = _loot_for(bp)
-        if loot:
-            ent["loot"] = loot
         if ent:
             table[bp] = ent
     with open(out_path, "w") as f:
