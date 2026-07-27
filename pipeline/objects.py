@@ -157,7 +157,7 @@ def resolve(bp, depth=0):
 def humanize(n):
     s = n
     for p in ("game_itemSpawner", "game_gameSpawner", "game_ObjectSpawner", "game_spawner",
-              "item_Spawner", "game_", "item_", "walker_"):
+              "item_Spawner", "game_", "item_", "walker_", "env_"):
         if s.startswith(p):
             s = s[len(p):]
             break
