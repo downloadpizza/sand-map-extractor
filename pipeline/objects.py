@@ -38,6 +38,7 @@ CATS = [
     ("locked",     "Locked / alarm boxes",  "#16b9aa"),
     ("key",        "Keys",                  "#19d2b0"),
     ("hazard",     "Hazards / explosives",  "#ff8c1a"),
+    ("sand",       "Revealing sand",        "#c2b280"),
     ("door",       "Destructible doors",    "#9aa0a6"),
     ("lockdoor",   "Locked doors (keyed)",  "#d24b6a"),
     ("enemy",      "Enemies / AI spawns",   "#e23b3b"),
@@ -101,6 +102,12 @@ def classify_obj(e):
         return "lockdoor" if "LockedComponent" in c else "door"
     if c & {"NavalMineDataComponent", "BombDataComponent"}:
         return "hazard"
+    # Sand that buries loot until an event uncovers it. Its own category rather than a hazard:
+    # it does not hurt you, it HIDES things, so it wants its own legend row and toggle. Note the
+    # component is a bare position marker (RevealingSandComponent : BaseWorldVectorComponent) --
+    # the reveal itself is driven by Shared.GameLoop.RevealingSands, not by any field here.
+    if "RevealingSandComponent" in c:
+        return "sand"
     if "CraftingWorkbenchDataComponent" in c:
         return "crafting"
     if "ProductionLineRecipeComponent" in c:

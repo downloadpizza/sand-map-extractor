@@ -474,8 +474,12 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
                 continue
             bp = i["blueprintName"]
             M = np.array(i["matrix"], np.float64)
-            if bp.startswith("env_revealingSand"):        # event timer-sand dunes that bury wrecks
-                continue
+            # Revealing sand used to be skipped outright. It is exactly what a player wants to
+            # see: it buries loot, and the same volumes are placed on an island AND its (Final)
+            # twin (Archipel 6/6, Rauchwolke 7/7, MeereSauge 4/4, Venedig 3/3) even though only
+            # the finale uncovers them -- so its position on the normal island is a map of what
+            # the finale hides. It now classifies as its own "sand" category, which gives it a
+            # legend row and a toggle, so it can be shown or hidden like anything else.
             r = IO.resolve(bp)
             if not r or r[1] is None:                       # ---- base (props / structure) ----
                 vn = i["viewName"]
