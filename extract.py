@@ -77,8 +77,8 @@ def main():
     ap.add_argument("--dune-amp", type=float, default=1.0, help="scale on the data-derived dune amplitude")
     ap.add_argument("--no-dune", action="store_true", help="sand = poiHeight relief only (flat sea-level pad)")
     ap.add_argument("--keep-hidden-materials", action="store_true",
-                    help="do NOT drop the materials listed in data/material_hidden.json "
-                         "(diagnostic: shows what that list is actually removing)")
+                    help="do NOT drop materials classified as non-display (glass, particles) "
+                         "(diagnostic: shows what that classification is actually removing)")
     ap.add_argument("--list", action="store_true", help="print the discovered locations and exit")
     args = ap.parse_args()
 

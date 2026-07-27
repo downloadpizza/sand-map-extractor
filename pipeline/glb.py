@@ -176,18 +176,50 @@ def _mat_colors():
     return _MAT_COLORS
 
 
-_MAT_HIDDEN = None
+_SURF_KEYS = ("_SurfaceType", "_ZWrite")
 
 
-def _mat_hidden():
-    """Material ids that are transparent / non-display (decals, glass); dropped at bake time."""
-    global _MAT_HIDDEN
-    if _MAT_HIDDEN is None:
+def _mat_hidden(geo):
+    """Material ids that are genuinely non-display (glass, particles); dropped at bake time.
+
+    Classified from the Material assets, not from a checked-in list. HDRP puts BOTH truly
+    transparent surfaces and *alpha-clipped opaque* ones above the plain Geometry queue, and
+    the two are not interchangeable: an alpha-clipped material (`_SurfaceType` 0, `_ZWrite` 1,
+    queue 2450-2549) is solid geometry with a cutout mask — metal grating, stair treads,
+    railings, foliage cards. Dropping those deletes real surfaces. Only the transparent band
+    (>=2750) is safe to drop, plus VFX/particle materials that take their queue from the shader
+    and declare themselves transparent with depth writes off.
+
+    Replaces data/material_hidden.json, which was carried in from an older repo and included
+    138 alpha-clipped opaque materials — among them env_stairsMetal_mat, i.e. the Dreadnought's
+    interior walkways.
+    """
+    hidden = set()
+    for o in geo.objects:
+        if o.type.name != "Material":
+            continue
         try:
-            _MAT_HIDDEN = set(str(x) for x in json.load(open(os.path.join(IO.DATA, "material_hidden.json"))))
+            m = o.read()
         except Exception:
-            _MAT_HIDDEN = set()
-    return _MAT_HIDDEN
+            continue
+        q = getattr(m, "m_CustomRenderQueue", None)
+        if q is not None and q >= 2750:
+            hidden.add(str(o.path_id))
+            continue
+        if q is not None and q >= 0:
+            continue                        # explicit queue below the transparent band: keep
+        f = {}
+        try:
+            for p in m.m_SavedProperties.m_Floats:
+                n = p[0] if isinstance(p, (list, tuple)) else getattr(p, "first", None)
+                v = p[1] if isinstance(p, (list, tuple)) else getattr(p, "second", None)
+                if n in _SURF_KEYS:
+                    f[n] = v
+        except Exception:
+            continue
+        if f.get("_SurfaceType") == 1.0 and f.get("_ZWrite") == 0.0:
+            hidden.add(str(o.path_id))      # queue comes from the shader; VFX/particles
+    return hidden
 
 
 def mat_color(mid):
@@ -370,6 +402,9 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
             idx.setdefault(p.split("/")[-1][:-7], o)
     print(f"  prefab index: {len(idx)}", flush=True)
 
+    hidden_ids = set() if keep_hidden else _mat_hidden(geo)
+    print(f"  non-display materials: {len(hidden_ids)}", flush=True)
+
     print("  loading EPB bundles for view map…", flush=True)
     env_epb = ctx.load(*EPB_BUNDLES)
     view_of = build_view_map(env_epb, ctx)
@@ -517,7 +552,7 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
         # ---- base: each distinct mesh written ONCE, placements as GPU instances ----
         if base_mat:
             n0 = nF = 0
-            hidden = set() if keep_hidden else _mat_hidden()
+            hidden = hidden_ids
             hid = []                       # (mid, tris) skipped as non-display materials
             gmat = {}                      # mid -> glTF material index (shared across meshes)
             worst_shear = 0.0
@@ -526,7 +561,7 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
                 mid = b["mid"]
                 ninst = len(b["X"])
                 if str(mid) in hidden:
-                    hid.append((mid, len(b["F"]) * ninst))
+                    hid.append((mid, len(b["F"])))
                     continue
                 V, F = _maxedge_cull(np.asarray(b["V"], np.float32), b["F"], maxedge)
                 if not len(F):
@@ -564,9 +599,9 @@ def bake_all(ctx, targets, inst_dir, sand_dir, proc_dir, out_dir,
                       f"has shear that a TRS instance cannot represent exactly", flush=True)
             if hid:
                 ht = sum(t for _, t in hid)
-                print(f"    [HIDDEN MATERIALS] {len(hid)} base material groups skipped via "
-                      f"data/material_hidden.json = {ht} tris ({100.0*ht/max(ht+nF,1):.1f}% of base):",
-                      flush=True)
+                print(f"    [HIDDEN MATERIALS] {len(hid)} base material groups skipped as "
+                      f"non-display = {ht} stored tris "
+                      f"({100.0*ht/max(ht+nF,1):.1f}% of stored base):", flush=True)
                 for mid, t in sorted(hid, key=lambda kv: -kv[1])[:10]:
                     print(f"      {t:7d} tris  mat_{mid}", flush=True)
         # ---- sand ground surface ----
